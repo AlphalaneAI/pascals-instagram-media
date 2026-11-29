@@ -27,7 +27,8 @@ for i in range(H): od.line([(0,i),(W,i)],fill=int(230*min(1,max(0,(i-720)/420)))
 im=Image.composite(Image.new('RGB',(W,H),INK),im,ov); d=ImageDraw.Draw(im); y=c.get('y',990)
 for ln in wrap(d,c['kicker'],F('b',84),980): d.text((70,y),ln,font=F('b',84),fill=GOLDL); y+=96
 for ln in wrap(d,c['title'],F('b',62),940): d.text((70,y),ln,font=F('b',62),fill=IVORY); y+=74
-d.text((W-70,1300),'Wischen →',font=F('m',32),fill=(210,206,196),anchor='rs'); im.save(f'{out}/{pre}-1.jpg',quality=92)
+if not os.environ.get('NO_SWIPE'): d.text((W-70,1300),'Wischen →',font=F('m',32),fill=(210,206,196),anchor='rs')
+im.save(f'{out}/{pre}-1.jpg',quality=92)
 for i,it in enumerate(spec['items']):
     im=Image.new('RGB',(W,H),IVORY); d=ImageDraw.Draw(im)
     d.text((90,150),str(i+1),font=F('b',200),fill=GOLDL); d.text((W-90,140),f'{i+2}/{N}',font=F('m',30),fill=MUTED,anchor='ra')
