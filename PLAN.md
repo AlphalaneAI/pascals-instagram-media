@@ -43,7 +43,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - 26.11.: Reel 1 veröffentlicht, https://www.instagram.com/reel/DgNpbRbxZOQ/
 - 27.11.: Reel «Bank Teil 2» IG https://www.instagram.com/reel/DgQVe9xu1oq/ + Facebook Post 247693705095520_122337473762224192 (IG-Aufruf wieder mit Timeout, trotzdem online)
 - 28.11.: Reel «Gym × Geld» IG Media 18081230075743939 + Facebook Post 247693705095520_122337660134224192 (diesmal ohne Timeout)
-- 29.11.: Karussell «Was ich mit 31 weiss» IG Media 18651279169002141 (nur Instagram)
+- 29.11.: Karussell «Was ich mit 31 weiss» IG Media 18651279169002141 + Facebook als Slideshow-Reel 247693705095520_122337865712224192
 
 ## Standard-Zeiten (ab 27.11.2026, Europe/Zurich)
 - Mittag 13:33, Abend 19:33. Nicht mehr 12:00/18:30.
@@ -51,7 +51,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 
 ## Facebook (ab 27.11.2026, von Pascal bestätigt)
 - Jedes Reel nach Instagram zusätzlich als Reel auf die Facebook-Seite «Pascal Schwab Solutions»: Windsor connector facebook_organic, account 247693705095520, action create_reel, gleiche video_url, description = gleiche Caption, aber «Link in Bio» (bzw. «Link in der Bio»/«Link in meiner Bio») durch https://moonshine-solutions.com/links ersetzen.
-- Nur Reels, keine Storys, keine Karussells.
+- Reels und Karussells (Pascals Wunsch 29.11.), keine Storys. Karussells: Facebook kann kein Karussell, darum mit tools/carousel_to_reel.py als Slideshow-Reel (9:16, ca. 3 s pro Bild, Musik) bauen, als <woche>/karussell-facebook.mp4 ablegen und per create_reel mit gleicher Caption posten.
 - Facebook-Vorgaben: 3–90 s, 9:16, mind. 540×960, 24–60 fps. Reels daher höchstens 90 s lang machen.
 - Bei Fehler oder Timeout auf Facebook nicht wiederholen, nur melden. Meldung an Pascal nennt Instagram und Facebook.
 - Jede neue Reel-Aufgabe gleich mit diesem Facebook-Schritt anlegen.
