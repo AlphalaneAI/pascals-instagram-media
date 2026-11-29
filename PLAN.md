@@ -43,6 +43,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - 26.11.: Reel 1 veröffentlicht, https://www.instagram.com/reel/DgNpbRbxZOQ/
 - 27.11.: Reel «Bank Teil 2» IG https://www.instagram.com/reel/DgQVe9xu1oq/ + Facebook Post 247693705095520_122337473762224192 (IG-Aufruf wieder mit Timeout, trotzdem online)
 - 28.11.: Reel «Gym × Geld» IG Media 18081230075743939 + Facebook Post 247693705095520_122337660134224192 (diesmal ohne Timeout)
+- 29.11.: Karussell «Was ich mit 31 weiss» IG Media 18651279169002141 (nur Instagram)
 
 ## Standard-Zeiten (ab 27.11.2026, Europe/Zurich)
 - Mittag 13:33, Abend 19:33. Nicht mehr 12:00/18:30.
