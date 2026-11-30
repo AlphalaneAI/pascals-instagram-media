@@ -16,7 +16,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - Karussells: im Raster, weiterhin erstes Bild immer Pascal (echtes Foto) oder Persönliches; Folgebilder Text/Erklärfigur. Ohne passendes Foto: kein Karussell.
 - Reel-Stil: Ausreden-Übersetzer mit komplett unscharfem Porträt (grad=false, blur 8); andere persönliche Reels Porträt oben scharf, Text unten.
 - Musik: selbst erzeugt (tools/music.py, Stile calm/lofi/lift/tech), abwechseln.
-- Finanzinhalte: keine Rendite-/Ertragsversprechen, kein «garantiert»/«risikolos», Hinweis «Allgemeine Information, keine Anlageberatung» nur bei konkreten Geld-Schritten und Vorsorge-Erklärungen, und nur in der Bildunterschrift (nicht im Video). Bei Mindset-Reels (z. B. Ausreden-Übersetzer), Gesundheit, KI, Familie weglassen (Pascals Entscheid 26.11.). Schweizer Rechtschreibung (ss). Keine Alphalane-Werbung auf diesem Profil. Krafttagebuch: @krafttagebuch in Fitness-Captions.
+- Finanzinhalte: keine Rendite-/Ertragsversprechen, kein «garantiert»/«risikolos», Hinweis «Allgemeine Information, keine Anlageberatung» nur bei konkreten Geld-Schritten und Vorsorge-Erklärungen, und nur in der Bildunterschrift (nicht im Video). Bei Mindset-Reels (z. B. Ausreden-Übersetzer), Gesundheit, KI, Familie weglassen (Pascals Entscheid 26.11.). Schweizer Rechtschreibung (ss). Keine Alphalane-Werbung auf diesem Profil, ausser dem angepinnten Firmen-Beitrag (Pascals Wunsch 30.11., mit vollem Risikohinweis, ohne Renditezahlen). Krafttagebuch: @krafttagebuch in Fitness-Captions.
 - Nur belegte Fakten über Pascal. Unsichere Aussagen vorher fragen.
 - Pascal gibt jede Woche gesammelt frei. Bedarf an Material eine Woche vorher melden, immer optional.
 
@@ -68,3 +68,6 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - Darf für @pascals.solutions genutzt werden, z. B. als Hintergrund für «Durchhalte-Köder» (Video statt Foto, ohne Ton).
 - Nicht denselben Ausschnitt verwenden, den Moonshine kurz davor gepostet hat (in deren Repo instagram/posted.json bzw. build_video_reel.js prüfen).
 - Grosse Videos vor dem Schnitt per ffmpeg auf 1080×1920, 30 fps, ≤ 90 s verkleinern.
+
+## Angepinnte Firmen-Beiträge (Entwurf 30.11.)
+- angepinnt/: Karussells Alphalane, Krafttagebuch, Moonshine (je 8 Bilder), Specs *.json, Werkzeug tools/pinned.py, Texte bildunterschriften.md. Anpinnen kann nur Pascal in der App.

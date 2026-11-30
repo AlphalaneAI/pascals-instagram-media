@@ -1,0 +1,99 @@
+{
+ "theme": {
+  "bg": "#0E1A3D",
+  "accent": "#F06A2A",
+  "accent2": "#FFA36E",
+  "muted": "#9FB0D8",
+  "mark": "kt-icon.png",
+  "mark_alpha": 0.1,
+  "mark_size": 560
+ },
+ "logo": {
+  "file": "kt-icon.png",
+  "h": 100,
+  "text": "KRAFTTAGEBUCH"
+ },
+ "cover": {
+  "photo": "treppe.jpg",
+  "yb": 0.1,
+  "kicker": "Meine Firmen · Krafttagebuch",
+  "title": "Jahrelang im Gym. Kein Fortschritt. Dann habe ich eine App gebaut.",
+  "hl": [
+   "eine App gebaut."
+  ]
+ },
+ "slides": [
+  {
+   "tag": "Meine Geschichte",
+   "t": "Mal Brust, mal Bizeps, mal gar nichts.",
+   "body": "Jahrelang stand ich im Gym und wusste nicht so recht, was ich mache. Es hat keinen Spass gemacht. Und gebracht hat es auch nichts."
+  },
+  {
+   "tag": "Der Wendepunkt",
+   "t": "Irgendwann habe ich ehrlich hingeschaut.",
+   "hl": [
+    "ehrlich"
+   ],
+   "list": [
+    "Jedes Training aufgeschrieben.",
+    "Mein Essen im Blick behalten, ohne zu hungern.",
+    "Drangeblieben, auch an Tagen ohne Lust."
+   ],
+   "note": "Massgeblich unterstützt hat mich dabei @strallashiftcoaching. Danke!"
+  },
+  {
+   "tag": "Das Ergebnis",
+   "t": "−16 kg in 6 Monaten.",
+   "hl": [
+    "−16 kg"
+   ],
+   "size": 96,
+   "body": "Und zum ersten Mal Freude am Training. Mein persönlicher Weg, jeder Körper ist anders."
+  },
+  {
+   "tag": "Darum gibt es die App",
+   "t": "Damit du nicht Jahre brauchst wie ich.",
+   "hl": [
+    "nicht Jahre"
+   ],
+   "body": "Abends nach Feierabend habe ich mit KI das Krafttagebuch gebaut. Alles, was mir geholfen hat, in einer App."
+  },
+  {
+   "tag": "Was sie kann",
+   "t": "Statt fünf Apps: eine.",
+   "list": [
+    "Trainingsplan auf Knopfdruck, im Gym oder zu Hause.",
+    "65 Übungen mit Anleitung.",
+    "Kalorien per Foto: die KI zählt mit.",
+    "Über 40 Rezepte mit Makros.",
+    "Gewichtskurve, Vorher-Nachher, Rekorde.",
+    "Ein Coach, der dich dranbleiben lässt."
+   ]
+  },
+  {
+   "tag": "So sieht's aus",
+   "t": "Dein Plan in einer Sekunde.",
+   "size": 60,
+   "img": "s-workout.png",
+   "ih": 860,
+   "ib": 110
+  },
+  {
+   "tag": "Kostenlos",
+   "t": "100 % gratis. Kein Abo. Keine Werbung.",
+   "hl": [
+    "100 % gratis."
+   ],
+   "list": [
+    "Aus der Schweiz.",
+    "iPhone, Android und Computer.",
+    "Kein Tracking, deine Daten bleiben deine."
+   ],
+   "cta": {
+    "photo": "treppe.jpg",
+    "text": "Starte heute auf krafttagebuch.ch",
+    "sub": "oder über den Link in meiner Bio"
+   }
+  }
+ ]
+}

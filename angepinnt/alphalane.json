@@ -1,0 +1,93 @@
+{
+ "theme": {
+  "bg": "#0B0B14",
+  "accent": "#8B5CF6",
+  "accent2": "#60A5FA",
+  "mark": "al-brain.png",
+  "mark_alpha": 0.16
+ },
+ "logo": {
+  "file": "al-word.png",
+  "h": 110
+ },
+ "cover": {
+  "photo": "telefon-laptop.jpg",
+  "yb": 0.15,
+  "kicker": "Meine Firmen · Alphalane AI",
+  "title": "Warum ich mit einem Trader eine KI gebaut habe.",
+  "hl": [
+   "eine KI gebaut habe."
+  ]
+ },
+ "slides": [
+  {
+   "tag": "Das Problem",
+   "t": "Selbst traden kostet Zeit, Nerven und oft Geld.",
+   "hl": [
+    "Zeit, Nerven"
+   ],
+   "body": "Wer selbst tradet, kämpft gegen Angst und Gier. Und gegen Profis, die längst mit Algorithmen arbeiten."
+  },
+  {
+   "tag": "Die Idee",
+   "t": "Algorithmisches Trading war lange den Hedge-Fonds vorbehalten.",
+   "hl": [
+    "Hedge-Fonds"
+   ],
+   "body": "Adrian und ich wollten das ändern: ein regelbasiertes System, das auch Privatpersonen nutzen können, ohne selbst Trader zu werden."
+  },
+  {
+   "tag": "Wer dahinter steht",
+   "t": "Zwei Köpfe, zwei Stärken.",
+   "list": [
+    "Adrian Bienz: über 10 Jahre Börsenerfahrung, ausgebildet von ehemaligen Hedge-Fonds-Managern, über 1500 Stunden Roboter-Programmierung.",
+    "Pascal Schwab: Strategie, Partnerschaften und Wachstum. Geschäftsführer der Moonshine Solutions GmbH."
+   ]
+  },
+  {
+   "tag": "Was Alphalane macht",
+   "t": "Logik statt Emotion.",
+   "hl": [
+    "Logik"
+   ],
+   "list": [
+    "Die KI analysiert die Futures-Märkte 24/5.",
+    "Sie entscheidet nach klaren Regeln und führt die Trades automatisch aus.",
+    "Risikomanagement mit Verlustgrenzen plus manuelle Überwachung durch unser Team."
+   ]
+  },
+  {
+   "tag": "Was du bekommst",
+   "t": "Klare Bedingungen.",
+   "list": [
+    "Das Konto läuft auf deinen Namen, bei einem Partner-Broker.",
+    "Start ab 2'000 USD.",
+    "Keine Fixkosten: 40 % Gewinnbeteiligung, nur auf Gewinne.",
+    "Jederzeit pausierbar, Kündigung mit einer Woche Frist.",
+    "Eigenes Dashboard mit Echtzeit-Einblick."
+   ]
+  },
+  {
+   "tag": "Ehrlich gesagt",
+   "t": "Trading ist riskant.",
+   "hl": [
+    "riskant."
+   ],
+   "body": "Trading ist mit erheblichen Risiken verbunden und kann bis zum Totalverlust des eingesetzten Kapitals führen. Setze nur Geld ein, dessen Verlust du verkraften kannst. Vergangene Ergebnisse sind keine Garantie für die Zukunft."
+  },
+  {
+   "tag": "Live erleben",
+   "t": "Schau der KI live über die Schulter.",
+   "hl": [
+    "live"
+   ],
+   "body": "Im kostenlosen Live-Webinar zeigen Adrian und ich das System, die Zahlen und beantworten alle Fragen.",
+   "cta": {
+    "photo": "anzug-gehend.jpg",
+    "text": "Termine & Infos im Link in meiner Bio",
+    "sub": "→ Alphalane AI"
+   },
+   "note": "Keine Anlageberatung. Trading birgt erhebliche Verlustrisiken."
+  }
+ ]
+}
