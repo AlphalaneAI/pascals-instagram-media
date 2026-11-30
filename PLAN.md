@@ -69,5 +69,8 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - Nicht denselben Ausschnitt verwenden, den Moonshine kurz davor gepostet hat (in deren Repo instagram/posted.json bzw. build_video_reel.js prüfen).
 - Grosse Videos vor dem Schnitt per ffmpeg auf 1080×1920, 30 fps, ≤ 90 s verkleinern.
 
-## Angepinnte Firmen-Beiträge (Entwurf 30.11.)
+## Angepinnte Firmen-Beiträge (fertig 30.11., NICHT sofort posten)
+- Pascal am 30.11.: in den Content-Plan einbauen, nicht sofort posten. Einplanen in Woche 3: Di 8.12. 13:33 Moonshine, Do 10.12. 13:33 Alphalane (vor dem Webinar am 13.12.), So 13.12. 19:33 Krafttagebuch (ersetzt das normale Wochen-Karussell). Mit dem Wochenpaket von Woche 3 zur Freigabe zeigen.
+- Jeweils auch auf Facebook als Slideshow (tools/carousel_to_reel.py, Swipe-Hinweis vorher entfernen bzw. Cover ohne «Swipe →» rendern).
+- Nach dem Posten Pascal eine Anleitung zum Anpinnen geben (eine Aufgabe, nach dem dritten Beitrag).
 - angepinnt/: Karussells Alphalane, Krafttagebuch, Moonshine (je 8 Bilder), Specs *.json, Werkzeug tools/pinned.py, Texte bildunterschriften.md. Anpinnen kann nur Pascal in der App.
