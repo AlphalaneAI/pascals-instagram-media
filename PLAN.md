@@ -39,13 +39,16 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 
 ## Technik Veröffentlichung (getestet 26.11.2026)
 - Basis-URL funktioniert: https://raw.githubusercontent.com/AlphalaneAI/pascals-instagram-media/claude/clever-hopper-ecg49y (Instagram akzeptiert die MP4 trotz octet-stream).
-- Windsor execute_action create_video_post kann nach 60 s mit «timed out» enden, obwohl das Reel veröffentlicht wird. Vor einem erneuten Versuch immer per get_data (media_id, timestamp, media_caption, last_2dT, ohne force_refresh) prüfen, ob der Beitrag schon da ist. Sonst entstehen Duplikate.
+- Windsor execute_action create_video_post kann nach 60 s mit «timed out» enden, obwohl das Reel veröffentlicht wird. Sonst entstehen Duplikate, wenn man es blind wiederholt.
+- Timeout-Regel (ab 1.12., Pascal): NICHT per get_data prüfen. Windsor liefert im Basis-Tarif nur veralteten Cache (force_refresh nicht erlaubt), ein neues Reel taucht dort oft nicht auf. Stattdessen denselben Aufruf mit exakt denselben Parametern genau einmal wiederholen. Windsor führt ihn innerhalb von 10 Minuten nicht erneut aus und meldet «identical request already completed … Nothing needs to be redone» samt Media-ID: dann ist es veröffentlicht. Wurde der Aufruf nie gestartet, führt die Wiederholung ihn aus. Nie ein drittes Mal senden.
+- Eine Media-ID heisst: Instagram hat den Beitrag angenommen. Bis er im Profil und im Reels-Tab sichtbar ist, können einige Minuten vergehen (1.12.: r1 war erst später sichtbar).
 - 26.11.: Reel 1 veröffentlicht, https://www.instagram.com/reel/DgNpbRbxZOQ/
 - 27.11.: Reel «Bank Teil 2» IG https://www.instagram.com/reel/DgQVe9xu1oq/ + Facebook Post 247693705095520_122337473762224192 (IG-Aufruf wieder mit Timeout, trotzdem online)
 - 28.11.: Reel «Gym × Geld» IG Media 18081230075743939 + Facebook Post 247693705095520_122337660134224192 (diesmal ohne Timeout)
 - 29.11.: Karussell «Was ich mit 31 weiss» IG Media 18651279169002141 + Facebook als Slideshow-Reel 247693705095520_122337865712224192
 - 30.11.: Reel «KI-App» wegen Neustart verpasst, am 1.12. 14:41 nachgeholt: Facebook 247693705095520_122338226864224192 ok; Instagram mit Timeout, von Pascal als online bestätigt
 - 1.12.: Story Warnung Fake-Profil pascals.solutionss (18026744420719762), Story Di (18000317223047794)
+- 1.12. 19:33: Reel r1 «Ausreden-Übersetzer #2» IG Media 17910176241599462 (Timeout, erst verzögert sichtbar, von Pascal bestätigt) + Facebook 247693705095520_122338280798224192
 
 ## Standard-Zeiten (ab 27.11.2026, Europe/Zurich)
 - Mittag 13:33, Abend 19:33. Nicht mehr 12:00/18:30.
