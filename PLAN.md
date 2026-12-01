@@ -44,7 +44,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - 27.11.: Reel «Bank Teil 2» IG https://www.instagram.com/reel/DgQVe9xu1oq/ + Facebook Post 247693705095520_122337473762224192 (IG-Aufruf wieder mit Timeout, trotzdem online)
 - 28.11.: Reel «Gym × Geld» IG Media 18081230075743939 + Facebook Post 247693705095520_122337660134224192 (diesmal ohne Timeout)
 - 29.11.: Karussell «Was ich mit 31 weiss» IG Media 18651279169002141 + Facebook als Slideshow-Reel 247693705095520_122337865712224192
-- 30.11.: Reel «KI-App» wegen Neustart verpasst, am 1.12. 14:41 nachgeholt: Facebook 247693705095520_122338226864224192 ok; Instagram mit Timeout, Daten zeigen es (noch) nicht, nicht wiederholt, Pascal prüft
+- 30.11.: Reel «KI-App» wegen Neustart verpasst, am 1.12. 14:41 nachgeholt: Facebook 247693705095520_122338226864224192 ok; Instagram mit Timeout, von Pascal als online bestätigt
 - 1.12.: Story Warnung Fake-Profil pascals.solutionss (18026744420719762), Story Di (18000317223047794)
 
 ## Standard-Zeiten (ab 27.11.2026, Europe/Zurich)
@@ -76,3 +76,4 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - Jeweils auch auf Facebook als Slideshow (tools/carousel_to_reel.py, Swipe-Hinweis vorher entfernen bzw. Cover ohne «Swipe →» rendern).
 - Nach dem Posten Pascal eine Anleitung zum Anpinnen geben (eine Aufgabe, nach dem dritten Beitrag).
 - angepinnt/: Karussells Alphalane, Krafttagebuch, Moonshine (je 8 Bilder), Specs *.json, Werkzeug tools/pinned.py, Texte bildunterschriften.md. Anpinnen kann nur Pascal in der App.
+- 1.12.: Fake-Konto pascals.solutionss von Pascal über das Instagram-Formular gemeldet.
