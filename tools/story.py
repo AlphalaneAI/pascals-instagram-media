@@ -14,8 +14,13 @@ def wrap(d,t,f,mw):
             else: out.append(c); c=w
         out.append(c)
     return out
+TONES={'ivory':((250,248,243),(232,222,196),True),'gold':((243,226,176),(190,152,72),True),'navy':((43,63,102),(11,18,34),False),'sage':((62,90,76),(18,29,24),False)}
 for s in json.load(open(sys.argv[1])):
-    if s.get('photo'):
+    tn=TONES.get(s.get('tone')); lt=bool(tn and tn[2])
+    if tn:
+        im=Image.new('RGB',(W,H)); dd=ImageDraw.Draw(im)
+        for i in range(H): dd.line([(0,i),(W,i)],fill=tuple(int(tn[0][j]+(tn[1][j]-tn[0][j])*i/H) for j in range(3)))
+    elif s.get('photo'):
         im=Image.open(os.path.join(ROOT,s['photo'])).convert('RGB'); r=max(W/im.width,H/im.height)
         im=im.resize((int(im.width*r)+1,int(im.height*r)+1)); x=(im.width-W)//2; im=im.crop((x,0,x+W,H))
         im=ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(6))).enhance(0.4)
@@ -24,9 +29,9 @@ for s in json.load(open(sys.argv[1])):
     f=F('sb',38); tw=d.textlength(s['label'],font=f)
     d.rounded_rectangle([(W-tw)/2-28,300,(W+tw)/2+28,372],radius=36,fill=GOLD); d.text((W/2,336),s['label'],font=f,fill=INK,anchor='mm')
     y=s.get('y',470)
-    for ln in wrap(d,s['t'],F('b',76),920): d.text((W/2,y),ln,font=F('b',76),fill=IVORY,anchor='ma'); y+=92
+    for ln in wrap(d,s['t'],F('b',76),920): d.text((W/2,y),ln,font=F('b',76),fill=INK if lt else IVORY,anchor='ma'); y+=92
     y+=30
-    for ln in wrap(d,s['sub'],F('m',46),900): d.text((W/2,y),ln,font=F('m',46),fill=(225,222,214),anchor='ma'); y+=62
+    for ln in wrap(d,s['sub'],F('m',46),900): d.text((W/2,y),ln,font=F('m',46),fill=(58,54,46) if lt else (225,222,214),anchor='ma'); y+=62
     if s.get('fig'):
         fi=Image.open(os.path.join(ROOT,'assets','figuren','pose_'+s['fig']+'.png')).convert('RGBA'); h=660
         fi=fi.resize((int(fi.width*h/fi.height),h)); im.paste(fi,((W-fi.width)//2,H-h-250),fi)
