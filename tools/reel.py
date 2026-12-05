@@ -32,11 +32,34 @@ def bg(spec):
     for i in range(H):  # subtle vertical gradient
         c=tuple(int(INK[k]+(30-INK[k])*0.25*(i/H)) for k in range(3)); d.line([(0,i),(W,i)],fill=c)
     return im
-def slide(spec,s,path):
-    im=bg(spec).copy(); d=ImageDraw.Draw(im)
+# Stile (spec["style"]): dark (Standard) | photo (erster Frame = scharfes Foto, Text unten) | ivory | gold | navy | sage
+TONES={'ivory':dict(a=(247,243,234),b=(232,222,196),light=True),'gold':dict(a=(243,226,176),b=(190,152,72),light=True),
+       'navy':dict(a=(43,63,102),b=(11,18,34),light=False),'sage':dict(a=(62,90,76),b=(18,29,24),light=False)}
+def tone_bg(t):
+    im=Image.new('RGB',(W,H)); d=ImageDraw.Draw(im)
+    for i in range(H):
+        k=i/H; d.line([(0,i),(W,i)],fill=tuple(int(t['a'][j]+(t['b'][j]-t['a'][j])*k) for j in range(3)))
+    return im
+def photo_cover(path):
+    im=cover(Image.open(path).convert('RGB'),W,H)
+    ov=Image.new('L',(W,H),0); od=ImageDraw.Draw(ov)
+    for i in range(H):
+        od.line([(0,i),(W,i)],fill=int(215*min(1,max(0,(i-820)/700))))
+    return Image.composite(Image.new('RGB',(W,H),(8,9,12)),im,ov)
+def slide(spec,s,path,idx=0):
+    style=s.get('style',spec.get('style')); tone=TONES.get(style); light=bool(tone and tone['light'])
+    pc=(s.get('bg') or spec.get('bg')) if style=='photo' and (idx==0 or s.get('bg')) else None
+    im=(photo_cover(pc) if pc else tone_bg(tone) if tone else bg(spec).copy()); d=ImageDraw.Draw(im)
     fig=s.get('fig')
+    TXT=INK if light else IVORY; ACC=(128,96,24) if light else GOLD; SUB=(58,54,46) if light else (225,222,214); HND=(90,84,72) if light else (200,196,186)
     # Profilraster zeigt nur die mittleren 3:4 (y 240-1680): Figuren-Layout als ein Block darin mittig
     py=330 if fig else 250
+    size0=s.get('size',74)
+    if pc:  # Foto-Titelbild: Text unten im Raster-Ausschnitt, Gesicht bleibt frei
+        _f=font('b',size0); _l=wrap(d,s['t'],_f,900); _sub=s.get('sub'); _fs=font('m',int(size0*0.62))
+        _sl=wrap(d,_sub,_fs,880) if _sub else []
+        _tot=len(_l)*int(size0*1.22)+(40+len(_sl)*int(size0*0.62*1.35) if _sl else 0)
+        py=1560-_tot-120
     if spec.get('label'):
         f=font('sb',38); tw=d.textlength(spec['label'],font=f)
         d.rounded_rectangle([(W-tw)/2-28,py,(W+tw)/2+28,py+72],radius=36,fill=GOLD)
@@ -50,23 +73,24 @@ def slide(spec,s,path):
         if fi.width>980: fi=fi.resize((980,int(fi.height*980/fi.width)),Image.LANCZOS)
         im.paste(fi,(int((W-fi.width)/2),1600-fi.height),fi)
     y=(s.get('cy') or (670 if fig else spec.get('cy',860)))-total//2
+    if pc: y=1560-total
     hl=s.get('hl',[])
     for ln in lines:
-        col=GOLD if any(h in ln for h in hl) else IVORY
-        d.text((W/2+3,y+3),ln,font=f,fill=(0,0,0),anchor='ma')
+        col=ACC if any(h in ln for h in hl) else TXT
+        if not light: d.text((W/2+3,y+3),ln,font=f,fill=(0,0,0),anchor='ma')
         d.text((W/2,y),ln,font=f,fill=col,anchor='ma'); y+=lh
     if sl:
         y+=40
-        for ln in sl: d.text((W/2,y),ln,font=fs,fill=(225,222,214),anchor='ma'); y+=slh
-    hy=440 if fig else spec.get('hy',1430)
-    if s.get('note') and fig: d.text((W/2,y+30),s['note'],font=font('m',28),fill=(170,166,158),anchor='ma')
-    d.text((W/2,hy),'@pascals.solutions',font=font('m',34),fill=(200,196,186),anchor='ma')
-    if s.get('note') and not fig: d.text((W/2,spec.get('hy',1430)+60),s['note'],font=font('m',28),fill=(170,166,158),anchor='ma')
+        for ln in sl: d.text((W/2,y),ln,font=fs,fill=SUB,anchor='ma'); y+=slh
+    hy=1610 if pc else 440 if fig else spec.get('hy',1430)
+    if s.get('note') and fig: d.text((W/2,y+30),s['note'],font=font('m',28),fill=HND,anchor='ma')
+    d.text((W/2,hy),'@pascals.solutions',font=font('m',34),fill=HND,anchor='ma')
+    if s.get('note') and not fig: d.text((W/2,spec.get('hy',1430)+60),s['note'],font=font('m',28),fill=HND,anchor='ma')
     im.save(path)
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; tmp=out+'_tmp'; os.makedirs(tmp,exist_ok=True)
 durs=[]; fps=30; xf=0.35
 for i,s in enumerate(spec['slides']):
-    p=f'{tmp}/{i:02d}.png'; slide(spec,s,p)
+    p=f'{tmp}/{i:02d}.png'; slide(spec,s,p,i)
     d=s.get('d', round(min(5.5,max(2.4,1.4+len(s['t']+s.get('sub',''))*0.045)),2)); durs.append(d)
     fr=int((d+xf)*fps)
     subprocess.run(['ffmpeg','-y','-loglevel','error','-loop','1','-i',p,'-vf',
