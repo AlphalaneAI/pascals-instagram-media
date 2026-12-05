@@ -17,6 +17,10 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 - Reel-Stil: Ausreden-Übersetzer mit komplett unscharfem Porträt (grad=false, blur 8); andere persönliche Reels Porträt oben scharf, Text unten.
 - Musik: selbst erzeugt (tools/music.py, Stile calm/lofi/lift/tech), abwechseln.
 - Finanzinhalte: keine Rendite-/Ertragsversprechen, kein «garantiert»/«risikolos», Hinweis «Allgemeine Information, keine Anlageberatung» nur bei konkreten Geld-Schritten und Vorsorge-Erklärungen, und nur in der Bildunterschrift (nicht im Video). Bei Mindset-Reels (z. B. Ausreden-Übersetzer), Gesundheit, KI, Familie weglassen (Pascals Entscheid 26.11.). Schweizer Rechtschreibung (ss). Keine Alphalane-Werbung auf diesem Profil, ausser dem angepinnten Firmen-Beitrag (Pascals Wunsch 30.11., mit vollem Risikohinweis, ohne Renditezahlen). Krafttagebuch: @krafttagebuch in Fitness-Captions.
+- Vielfalt (Pascal, 5.12.): Höchstens 3 von 8 Reels pro Woche mit Erklärfigur, nur bei Erklär-Themen (Vorsorge, Bank, Anleitungen). Mindset-, Familien-, Gym- und KI-Alltag-Reels mit Pascals Foto (Porträt scharf oben, Text unten, oder Foto als Hintergrund). Woche 50 hatte 6 von 8 mit Figur, das nicht wiederholen.
+- Fotos: Pascal erlaubt ausdrücklich alles, was in einem Repo oder Drive-Ordner liegt (5.12.). Quellen: Drive «Moonshine Instagram/Fotos» (Ordner 14W39G8MmkROjlKqtguN7udJlYBzrGih_), Drive «Pascal Medien – alle Marken» (1FT8p8zAjKwH3lUaHce5Li83TLagMK24g), die Medien-Repos. Pro Woche verschiedene Fotos wählen, nicht immer dasselbe Porträt. Weiter gelten die Foto-Sperren im Moonshine-RUNBOOK (Logos anderer Firmen entfernen) und «Polizeiberuf nie erwähnen».
+- Titelbild: Das Raster zeigt nur y 240-1680 des Frames (3:4). Wichtiges im ersten Frame immer in diesem Bereich mittig platzieren.
+- Dauerfreigabe (Pascal, 5.12.): Geplante Veröffentlichungs-Aufträge («Freigegeben von Pascal …») sofort ausführen, ohne Rückfrage.
 - Nur belegte Fakten über Pascal. Unsichere Aussagen vorher fragen.
 - Pascal gibt jede Woche gesammelt frei. Bedarf an Material eine Woche vorher melden, immer optional.
 
