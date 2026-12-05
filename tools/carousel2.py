@@ -21,6 +21,14 @@ def pose(n,h):
     fi=Image.open(os.path.join(ROOT,'assets','figuren','pose_'+n+'.png')).convert('RGBA'); return fi.resize((int(fi.width*h/fi.height),h),Image.LANCZOS)
 spec=json.load(open(sys.argv[1])); out=sys.argv[2]; pre=sys.argv[3]; os.makedirs(out,exist_ok=True)
 N=len(spec['items'])+2; c=spec['cover']
+# spec["tone"]: ivory (Standard) | gold | navy | sage – Innenseiten farbig wie bei Moonshine, damit das Raster abwechselt
+TONES={'ivory':((250,248,243),(250,248,243),False),'gold':((243,226,176),(200,160,80),True),'navy':((43,63,102),(11,18,34),False),'sage':((62,90,76),(18,29,24),False)}
+ta,tb,tl=TONES[spec.get('tone','ivory')]; dark=spec.get('tone','ivory') in('navy','sage')
+TX=IVORY if dark else INK; NUM=GOLDL if dark else (128,96,24) if tl else GOLDL; SB=(225,222,214) if dark else (58,54,46); MU=(190,186,176) if dark else (90,84,72)
+def tbg():
+    im=Image.new('RGB',(W,H)); dd=ImageDraw.Draw(im)
+    for i in range(H): dd.line([(0,i),(W,i)],fill=tuple(int(ta[j]+(tb[j]-ta[j])*i/H) for j in range(3)))
+    return im
 im=cover(Image.open(os.path.join(ROOT,c['photo'])).convert('RGB'),W,H,c.get('yb',0.0))
 ov=Image.new('L',(W,H),0); od=ImageDraw.Draw(ov)
 for i in range(H): od.line([(0,i),(W,i)],fill=int(230*min(1,max(0,(i-720)/420))))
@@ -30,15 +38,15 @@ for ln in wrap(d,c['title'],F('b',62),940): d.text((70,y),ln,font=F('b',62),fill
 if not os.environ.get('NO_SWIPE'): d.text((W-70,1300),'Wischen →',font=F('m',32),fill=(210,206,196),anchor='rs')
 im.save(f'{out}/{pre}-1.jpg',quality=92)
 for i,it in enumerate(spec['items']):
-    im=Image.new('RGB',(W,H),IVORY); d=ImageDraw.Draw(im)
-    d.text((90,150),str(i+1),font=F('b',200),fill=GOLDL); d.text((W-90,140),f'{i+2}/{N}',font=F('m',30),fill=MUTED,anchor='ra')
+    im=tbg(); d=ImageDraw.Draw(im)
+    d.text((90,150),str(i+1),font=F('b',200),fill=NUM); d.text((W-90,140),f'{i+2}/{N}',font=F('m',30),fill=MU,anchor='ra')
     tw=900 if not it.get('fig') else 600; y=440
-    for ln in wrap(d,it['t'],F('b',66),tw): d.text((90,y),ln,font=F('b',66),fill=INK); y+=80
-    y+=36; d.line([(90,y),(190,y)],fill=GOLD,width=6); y+=56
-    for ln in wrap(d,it['s'],F('m',42),tw): d.text((90,y),ln,font=F('m',42),fill=(60,60,66)); y+=58
+    for ln in wrap(d,it['t'],F('b',66),tw): d.text((90,y),ln,font=F('b',66),fill=TX); y+=80
+    y+=36; d.line([(90,y),(190,y)],fill=NUM,width=6); y+=56
+    for ln in wrap(d,it['s'],F('m',42),tw): d.text((90,y),ln,font=F('m',42),fill=SB); y+=58
     if it.get('fig'):
         fi=pose(it['fig'],720); im.paste(fi,(W-fi.width-40,H-fi.height-60),fi)
-    d.text((90,1250),'@pascals.solutions',font=F('m',30),fill=MUTED); im.save(f'{out}/{pre}-{i+2}.jpg',quality=92)
+    d.text((90,1250),'@pascals.solutions',font=F('m',30),fill=MU); im.save(f'{out}/{pre}-{i+2}.jpg',quality=92)
 e=spec['end']; im=Image.new('RGB',(W,H),INK); d=ImageDraw.Draw(im)
 p=cover(Image.open(os.path.join(ROOT,e['photo'])).convert('RGB'),420,420,0.1); m=Image.new('L',(420,420),0); ImageDraw.Draw(m).ellipse([0,0,419,419],fill=255)
 im.paste(p,(330,170),m); d.ellipse([326,166,754,594],outline=GOLDL,width=6); y=690
