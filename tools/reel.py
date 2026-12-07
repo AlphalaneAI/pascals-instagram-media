@@ -102,7 +102,11 @@ fc=''; prev='[0:v]'; off=0
 for i in range(1,n):
     off+=durs[i-1]; fc+=f"{prev}[{i}:v]xfade=transition=fade:duration={xf}:offset={off:.3f}[v{i}];"; prev=f'[v{i}]'
 total=sum(durs)+xf
-subprocess.run(['python3',os.path.dirname(__file__)+'/music.py',tmp+'/m.wav',str(total+0.5),spec.get('music','calm')],check=True)
-subprocess.run(['ffmpeg','-y','-loglevel','error',*inputs,'-i',tmp+'/m.wav','-filter_complex',fc.rstrip(';'),'-map',prev,'-map',f'{n}:a',
-  '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',out],check=True)
+if spec.get('music')=='none':  # ohne Ton (z. B. Durchhalte-Köder)
+    subprocess.run(['ffmpeg','-y','-loglevel','error',*inputs,'-filter_complex',fc.rstrip(';'),'-map',prev,
+      '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-an','-movflags','+faststart',out],check=True)
+else:
+    subprocess.run(['python3',os.path.dirname(__file__)+'/music.py',tmp+'/m.wav',str(total+0.5),spec.get('music','calm')],check=True)
+    subprocess.run(['ffmpeg','-y','-loglevel','error',*inputs,'-i',tmp+'/m.wav','-filter_complex',fc.rstrip(';'),'-map',prev,'-map',f'{n}:a',
+      '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',out],check=True)
 print(out, round(total,1),'s')

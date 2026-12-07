@@ -1,0 +1,54 @@
+{
+ "label": "Was die Bank dir nicht erklärt · Teil 4",
+ "style": "gold",
+ "music": "lofi",
+ "slides": [
+  {
+   "t": "Teil 4: So schätzt du deine Vorsorgelücke ein.",
+   "sub": "In 3 Schritten, ohne Rechenkünste.",
+   "hl": [
+    "Vorsorgelücke"
+   ],
+   "size": 76,
+   "fig": "zeigt_links",
+   "d": 3.4
+  },
+  {
+   "t": "Schritt 1: Dein heutiges Einkommen.",
+   "sub": "Was kommt jeden Monat netto auf dein Konto?",
+   "size": 74,
+   "fig": "smartphone"
+  },
+  {
+   "t": "Schritt 2: Deine erwartete Rente.",
+   "sub": "Im Ausweis deiner Pensionskasse steht eine Prognose. Dazu kommt die AHV, ihr Auszug ist kostenlos bestellbar.",
+   "size": 68,
+   "fig": "blazer_dokument"
+  },
+  {
+   "t": "Schritt 3: Die Differenz.",
+   "sub": "Was du heute zum Leben brauchst, minus erwartete Rente. Das ist grob deine Lücke.",
+   "size": 76,
+   "fig": "nachdenklich"
+  },
+  {
+   "t": "Faustregel:",
+   "sub": "Vielen reichen im Alter etwa 60 bis 80 % des bisherigen Einkommens. Dein Wert hängt von deinem Leben ab.",
+   "size": 84,
+   "fig": "idee"
+  },
+  {
+   "t": "Das ist eine Schätzung, kein Urteil.",
+   "sub": "Wer die Zahl kennt, kann entscheiden.",
+   "size": 76,
+   "fig": "schulterzucken"
+  },
+  {
+   "t": "Willst du wissen, wo du stehst? ↓",
+   "sub": "Der kostenlose 3-Minuten-Check ist im Link in meiner Bio.",
+   "size": 70,
+   "fig": "winkt",
+   "d": 3.5
+  }
+ ]
+}

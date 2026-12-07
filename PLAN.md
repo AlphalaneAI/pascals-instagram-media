@@ -35,6 +35,7 @@ Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzu
 
 ## Wochenroutine
 - Jeden Montagabend prüfen: Ist für die nächsten 7 Tage Content fertig und freigegeben? Wenn nicht: nächste Woche erstellen (tools/reel.py, tools/carousel2.py, tools/story.py, Specs in JJJJ-wKW/spec/), in JJJJ-wKW/ ablegen, pushen und Pascal gesammelt zur Freigabe schicken. Erst nach seinem OK die Veröffentlichungen einplanen.
+- Woche 3 (KW 51, 8.–14.12.): 2026-w51/ fertig, Plan-Tabelle und Texte in 2026-w51/bildunterschriften.md, wartet auf Pascals Freigabe. Firmen-Beiträge (angepinnt/) und Durchhalte-Köder (r7, `music: none`) sind darin eingeplant.
 - Woche 2: 2026-w50/ (1.–7.12.), Plan-Tabelle in 2026-w50/bildunterschriften.md.
 - Erklärfigur-Posen: assets/figuren/pose_*.png (in Specs als "fig": "<name>").
 

@@ -1,0 +1,44 @@
+{
+ "label": "Gym × Geld",
+ "style": "sage",
+ "music": "lift",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/felsen-schritt.jpg",
+   "t": "Steigern gilt auch beim Geld.",
+   "sub": "Was Krafttraining dir übers Sparen beibringt.",
+   "hl": [
+    "beim Geld."
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "t": "Regel 1: Klein anfangen.",
+   "sub": "Zu schwere Gewichte am ersten Tag enden mit Pause. Eine zu hohe Sparrate auch.",
+   "size": 76
+  },
+  {
+   "t": "Regel 2: Regelmässig schlägt perfekt.",
+   "sub": "Drei kurze Einheiten pro Woche bringen mehr als ein Heldentag. Wie ein Dauerauftrag am Monatsanfang.",
+   "size": 70
+  },
+  {
+   "t": "Regel 3: Langsam steigern.",
+   "sub": "Mit jeder Lohnerhöhung einen kleinen Teil mehr zur Seite, ohne dass es wehtut.",
+   "size": 76
+  },
+  {
+   "t": "Regel 4: Messen.",
+   "sub": "Wer sein Training aufschreibt, bleibt dran. Wer seine Ausgaben anschaut, auch.",
+   "size": 84
+  },
+  {
+   "t": "Welche Regel setzt du diese Woche um? ↓",
+   "sub": "Folg mir für Teil 3 von «Gym × Geld».",
+   "size": 72,
+   "d": 3.5
+  }
+ ]
+}
