@@ -39,7 +39,7 @@ d.text((70,y),c['kicker'].upper(),font=F('sb',30),fill=AC); y+=56
 for ln in wrap(d,c['title'],F('x',78),950):
     col=AC2 if any(h in ln for h in c.get('hl',[])) else TX
     d.text((70,y),ln,font=F('x',78),fill=col); y+=88
-d.text((W-70,1300),'Swipe →',font=F('m',30),fill=MU,anchor='rs')
+if not os.environ.get('NO_SWIPE'): d.text((W-70,1300),'Swipe →',font=F('m',30),fill=MU,anchor='rs')
 im.save(f'{out}/01.jpg',quality=93)
 for i,s in enumerate(spec['slides']):
     im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im,'RGBA')
