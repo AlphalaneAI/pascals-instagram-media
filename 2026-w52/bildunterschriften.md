@@ -29,3 +29,39 @@ Wenn dein Kalender sagt: Meeting Nummer 7. 😅 Was ist dein Meeting-Rekord an e
 #meetings #bürohumor #unternehmerleben #lifestyle #papaleben
 
 ---
+
+## l4 – Kein Wecker. Kein Postfach.
+
+Wann warst du zuletzt so entspannt? 🌊 Kein Wecker. Kein Postfach. Nur Meer und Zeit.
+
+Wo tankst du auf? 👇
+
+#lifestyle #meer #entspannung #freiheit #papaleben
+
+---
+
+## l5 – Schweiz, du bist unfair schön
+
+Schweiz, du bist unfair schön. 🇨🇭 Berge, Schnee, Sonne. Was war dein schönster Ausblick?
+
+#schweiz #berge #lifestyle #outdoor #naturliebe
+
+---
+
+## l6 – Training schlägt jede Ausrede
+
+Training schlägt jede Ausrede. 💪 Dein Park ist dein Gym, ein Abo brauchst du dafür nicht.
+
+Wo trainierst du am liebsten? 👇 Und wenn du einen Plan willst: @krafttagebuch.
+
+#training #krafttraining #fitnessalltag #outdoorworkout #krafttagebuch
+
+---
+
+## l7 – Stadt oder Natur?
+
+Montag-Gang, Treppe statt Lift, Stadt oder Natur? Ich will beides. 🏙️🌲 Welche Stadt hat dein Herz?
+
+#stadtleben #naturliebe #lifestyle #montagsmotivation #schweiz
+
+---

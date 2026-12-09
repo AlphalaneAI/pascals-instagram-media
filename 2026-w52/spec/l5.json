@@ -1,0 +1,32 @@
+{
+ "music": "lift",
+ "segments": [
+  {
+   "clip": "IMG_8955.mov",
+   "ss": 1,
+   "d": 2.5,
+   "t": "Schweiz, du bist unfair schön.",
+   "hl": [
+    "unfair schön."
+   ]
+  },
+  {
+   "clip": "IMG_3468.mov",
+   "ss": 6.0,
+   "d": 2.2,
+   "t": "Schnee im Gesicht. Gut so."
+  },
+  {
+   "clip": "IMG_3268.mov",
+   "ss": 3,
+   "d": 2.2,
+   "t": "Sonne tanken schlägt jedes Büro."
+  },
+  {
+   "clip": "34c9bbc5.mov",
+   "ss": 4,
+   "d": 2.5,
+   "t": "Dein schönster Ausblick? ↓"
+  }
+ ]
+}
