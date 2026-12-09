@@ -10,6 +10,17 @@
 35 % Geld verständlich · 20 % Gesundheit & Training · 20 % Papa- & Unternehmer-Leben · 25 % KI im Alltag (ab KW 51 auf Pascals Wunsch gestärkt: praktische KI-Hilfe, konkrete Prompts. KI ist nicht das Hauptthema, kommt aber öfter vor, gern auch als Werkzeug innerhalb von Geld-, Gesundheits- und Familien-Beiträgen)
 Serien: «Ausreden-Übersetzer», «Was die Bank dir nicht erklärt» (Fortsetzung des 428k-Reels vom 31.3.2025), «Gym × Geld», «Was ich mit 31 weiss», «Tagsüber Papa, abends Entwickler».
 
+## Kurswechsel Reichweite (Pascal, 9.12.2026) – gilt ab Woche 52
+Problem: Nur Wissen verteilen bringt zu wenig Reichweite. Wissen bleibt wichtig, aber lockerer, mit mehr Schmackes, und das Profil zeigt neben Finanzen auch einen coolen Lifestyle.
+- **Mehr Schmackes im ersten Moment:** Der erste Frame und der erste Satz entscheiden. Hook in max. 1,5 s, direkt, auch mit Schmerz («Dein Konto Mitte Monat.», «3 Abos, die du nie nutzt, kosten dich im Jahr …»). Reels kürzer (10–20 s), schnellere Wechsel, grosse Schrift, ein klarer Gedanke pro Reel.
+- **Schmerz ja, Angstmache nein:** Ehrlich und spitz, nie mit unbelegten Zahlen, nie mit Drohungen oder Verlustängsten. Finanz-Regeln aus CLAUDE.md gelten weiter (keine Renditeversprechen, kein «garantiert»/«risikolos», Hinweis «Allgemeine Information, keine Anlageberatung» bei konkreten Geld-Schritten). Nach dem Schmerz kommt immer ein ruhiger, machbarer erster Schritt.
+- **Lockerer:** Humor, Selbstironie, kurze Sätze, Du-Form. Weniger Lehrbuch, mehr Alltag. Schweizer Rechtschreibung (ss).
+- **Neue Säulen-Mischung pro Woche (von 8 Reels + 1 Karussell + 3 Storys):** Lifestyle ca. 35 % (Reisen, Küste, Training, Style, Morgenroutine, Papa-Alltag, Cafés, Unterwegs), Geld mit Schmerz-Hook ca. 30 %, Gesundheit & Training 15 %, KI 10 %, Papa-/Unternehmer-Leben 10 %. Mindestens 3 Reels pro Woche reiner Lifestyle ohne Finanzthema.
+- **Lifestyle-Reels:** echte Clips von Pascal aus dem Drive-Ordner «Lifestyle-Videos» (Ordner 1w_HiiUaVQTMFlJ-IEovnqO6wk3Tc85fF) und Fotos, mit Musik aus dem Drive-Ordner «Moonshine Musik», kurzer Text-Overlay, Schluss mit leiser Frage oder Pointe. Schön und hochwertig, im Look von Moonshine (warm, Gold, Elfenbein, viel Licht), nicht wie ein Lehrvideo.
+- **Weniger Erklärfigur:** Figur nur noch bei Erklär-Themen, höchstens 2 von 8 Reels. Foto- und Videobilder haben Vorrang.
+- **Bio und Positionierung:** Der Profilname nennt «Finanzen, Fitness & Papa-Leben». Ein Vorschlag für eine lockerere Bio inkl. Lifestyle geht an Pascal zur Freigabe, nicht selbst ändern.
+- Nur belegte Fakten über Pascal. Unsichere Aussagen vorher fragen. Gesperrte Fotos laut Moonshine-RUNBOOK nicht verwenden.
+
 ## Regeln
 - Teilen-Aufruf («Schick das jemandem, der …») nur wo er natürlich passt, nicht in jedem Beitrag.
 - Reels: ab 27.11. als NORMALE Reels (share_to_feed=true, keine trial_params), erscheinen im Reels-Tab und im Profilraster (Pascals Entscheid vom 26.11.).
