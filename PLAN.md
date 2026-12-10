@@ -113,3 +113,5 @@ Ideen für @pascals.solutions (nicht abschreiben, eigene Texte und eigene Bilder
 - Nach dem Posten Pascal eine Anleitung zum Anpinnen geben (eine Aufgabe, nach dem dritten Beitrag).
 - angepinnt/: Karussells Alphalane, Krafttagebuch, Moonshine (je 8 Bilder), Specs *.json, Werkzeug tools/pinned.py, Texte bildunterschriften.md. Anpinnen kann nur Pascal in der App.
 - 1.12.: Fake-Konto pascals.solutionss von Pascal über das Instagram-Formular gemeldet.
+
+- **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.

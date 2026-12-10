@@ -1,17 +1,17 @@
 {
- "imgdir": "/tmp/claude-0/-home-user-Moonshine-Solutions/7adac36a-570b-57cd-99eb-1cc56ff85192/scratchpad/fotos",
+ "imgdir": "/tmp/claude-0/-home-user-Moonshine-Solutions/7adac36a-570b-57cd-99eb-1cc56ff85192/scratchpad/real",
  "slides": [
   {
    "top": {
-    "img": "p41.png",
-    "cy": 0.22,
-    "t": "Erfolg,",
+    "img": "felsen-schritt.jpg",
+    "cy": 0.5,
+    "t": "Mutig sein,",
     "al": "l",
-    "ty": 0.74
+    "ty": 0.72
    },
    "bottom": {
-    "img": "p08.png",
-    "cy": 0.2,
+    "img": "wald.jpg",
+    "cy": 0.4,
     "t": "ohne den Boden zu verlieren.",
     "al": "r",
     "ty": 0.68
@@ -19,72 +19,74 @@
   },
   {
    "top": {
-    "img": "p35.png",
-    "cy": 0.25,
+    "img": "mittagessen.jpg",
+    "cy": 0.42,
     "t": "Ehrgeiz,",
-    "al": "r",
-    "ty": 0.74
+    "al": "l",
+    "ty": 0.72
    },
    "bottom": {
     "img": "j05.jpg",
     "cy": 0.45,
     "t": "ohne die Familie zu vergessen.",
-    "al": "l",
+    "al": "r",
     "ty": 0.68
    }
   },
   {
    "top": {
-    "img": "p28.png",
-    "cy": 0.35,
-    "t": "Fokus,",
+    "img": "j02.jpg",
+    "cy": 0.3,
+    "cx": 0.5,
+    "t": "Pünktlich sein,",
     "al": "l",
-    "ty": 0.74
+    "ty": 0.72
    },
    "bottom": {
-    "img": "p18.png",
-    "cy": 0.3,
-    "t": "ohne den Humor zu verlieren.",
-    "al": "r",
+    "img": "j06.jpg",
+    "cy": 0.4,
+    "t": "ohne die Nähe zu verlieren.",
+    "al": "l",
     "ty": 0.68
    }
   },
   {
    "top": {
-    "img": "p22.png",
-    "cy": 0.35,
-    "t": "Arbeiten,",
-    "al": "r",
-    "ty": 0.74
+    "img": "see-sonnenuntergang.jpg",
+    "cy": 0.4,
+    "t": "Abschalten,",
+    "al": "l",
+    "ty": 0.72,
+    "cx": 0.3
+   },
+   "bottom": {
+    "img": "j01.jpg",
+    "cy": 0.55,
+    "t": "ohne schlechtes Gewissen.",
+    "al": "l",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "kueste-selfie.jpg",
+    "cy": 0.4,
+    "t": "Gross denken,",
+    "al": "l",
+    "ty": 0.72
    },
    "bottom": {
     "img": "j07.jpg",
-    "cy": 0.65,
-    "t": "ohne dafür zu leben.",
+    "cy": 0.5,
+    "t": "ohne den Alltag zu verachten.",
     "al": "l",
-    "ty": 0.68
-   }
-  },
-  {
-   "top": {
-    "img": "p14.png",
-    "cy": 0.38,
-    "t": "Genuss,",
-    "al": "l",
-    "ty": 0.74
-   },
-   "bottom": {
-    "img": "p10.png",
-    "cy": 0.3,
-    "t": "ohne Ausreden.",
-    "al": "r",
     "ty": 0.68
    }
   },
   {
    "single": {
-    "img": "p12.png",
-    "cy": 0.4,
+    "img": "anzug-gehend.jpg",
+    "cy": 0.5,
     "t": "Was ist dein «ohne»?\n\nSchreib es mir in die Kommentare.",
     "al": "c",
     "ty": 0.66,
