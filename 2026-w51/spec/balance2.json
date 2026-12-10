@@ -1,0 +1,95 @@
+{
+ "imgdir": "/tmp/claude-0/-home-user-Moonshine-Solutions/7adac36a-570b-57cd-99eb-1cc56ff85192/scratchpad/fotos",
+ "slides": [
+  {
+   "top": {
+    "img": "p41.png",
+    "cy": 0.22,
+    "t": "Erfolg,",
+    "al": "l",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "p08.png",
+    "cy": 0.2,
+    "t": "ohne den Boden zu verlieren.",
+    "al": "r",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "p35.png",
+    "cy": 0.25,
+    "t": "Ehrgeiz,",
+    "al": "r",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "j05.jpg",
+    "cy": 0.45,
+    "t": "ohne die Familie zu vergessen.",
+    "al": "l",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "p28.png",
+    "cy": 0.35,
+    "t": "Fokus,",
+    "al": "l",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "p18.png",
+    "cy": 0.3,
+    "t": "ohne den Humor zu verlieren.",
+    "al": "r",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "p22.png",
+    "cy": 0.35,
+    "t": "Arbeiten,",
+    "al": "r",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "j07.jpg",
+    "cy": 0.65,
+    "t": "ohne dafür zu leben.",
+    "al": "l",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "p14.png",
+    "cy": 0.38,
+    "t": "Genuss,",
+    "al": "l",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "p10.png",
+    "cy": 0.3,
+    "t": "ohne Ausreden.",
+    "al": "r",
+    "ty": 0.68
+   }
+  },
+  {
+   "single": {
+    "img": "p12.png",
+    "cy": 0.4,
+    "t": "Was ist dein «ohne»?\n\nSchreib es mir in die Kommentare.",
+    "al": "c",
+    "ty": 0.66,
+    "fs": 54
+   }
+  }
+ ]
+}

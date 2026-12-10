@@ -2,7 +2,7 @@
 # spec: {"imgdir":"...","slides":[{"top":{"img":"a.jpg","cy":0.3,"t":"Text","al":"l|r|c","ty":0.75},"bottom":{...}}, {"single":{"img":"x.jpg","cy":0.4,"t":"Text"}}]}
 # Format 1080x1350 (4:5), jede Hälfte 1080x675. NO_SWIPE bleibt ohne Wirkung (kein Hinweis auf dem Bild).
 import sys, os, json
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 W,H=1080,1350; HH=H//2
 F=lambda s: ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf',s)
 def wrap(d,t,f,mw):
@@ -16,7 +16,7 @@ def wrap(d,t,f,mw):
         out.append(c)
     return out
 def crop(path,w,h,cy,cx=0.5):
-    im=Image.open(path).convert('RGB'); r=max(w/im.width,h/im.height)
+    im=ImageOps.exif_transpose(Image.open(path)).convert('RGB'); r=max(w/im.width,h/im.height)
     im=im.resize((int(im.width*r)+1,int(im.height*r)+1),Image.LANCZOS)
     y=int(min(max(im.height*cy-h/2,0),im.height-h)); x=int(min(max(im.width*cx-w/2,0),im.width-w))
     return im.crop((x,y,x+w,y+h))

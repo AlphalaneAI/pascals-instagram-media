@@ -161,3 +161,8 @@ Welcher Satz trifft dich am meisten? Schreib mir die Nummer 👇
 
 ---
 
+
+## balance2 (Karussell Teil 2, Split-Screen «ohne …», noch nicht eingeplant)
+Welcher Satz bist du? Ehrgeiz, Fokus, Genuss – und trotzdem ein Leben, das sich nach dir anfühlt. 🖤
+Schreib mir dein «ohne» in die Kommentare 👇
+#lifestyle #balance #mindset #papaleben #unternehmerleben
