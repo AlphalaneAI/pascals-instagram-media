@@ -115,3 +115,5 @@ Ideen für @pascals.solutions (nicht abschreiben, eigene Texte und eigene Bilder
 - 1.12.: Fake-Konto pascals.solutionss von Pascal über das Instagram-Formular gemeldet.
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
+
+- **Hashtag (Pascal, 10.12.)**: nie #finanzberatung, stattdessen #finanzbildung (Pascal ist kein Finanzberater).

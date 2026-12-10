@@ -155,4 +155,4 @@ Welche davon kannst du nicht sofort beantworten? Schreib mir die Nummer 👇
 
 Wenn du wissen willst, wo du stehst: Der kostenlose 3-Minuten-Check ist im Link in meiner Bio.
 
-#finanzberatung #vorsorge #finanzenschweiz #bern #freiburg
+#finanzbildung #vorsorge #finanzenschweiz #bern #freiburg
