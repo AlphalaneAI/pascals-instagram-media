@@ -150,3 +150,14 @@ Wann trainierst du diese Woche? 👇
 #krafttraining #homeworkout #fitnessalltag #festtage #krafttagebuch
 
 ---
+
+## balance – Karussell «Ohne …» (Sa 12.12., 13:33)
+
+Ambitioniert sein und trotzdem leben. Beides geht. 🖤
+
+Welcher Satz trifft dich am meisten? Schreib mir die Nummer 👇
+
+#lifestyle #balance #mindset #papaleben #unternehmerleben
+
+---
+

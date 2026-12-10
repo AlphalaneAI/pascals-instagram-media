@@ -23,6 +23,17 @@ Problem: Nur Wissen verteilen bringt zu wenig Reichweite. Wissen bleibt wichtig,
 - **Bio und Positionierung:** Der Profilname nennt «Finanzen, Fitness & Papa-Leben». Ein Vorschlag für eine lockerere Bio inkl. Lifestyle geht an Pascal zur Freigabe, nicht selbst ändern.
 - Nur belegte Fakten über Pascal. Unsichere Aussagen vorher fragen. Gesperrte Fotos laut Moonshine-RUNBOOK nicht verwenden.
 
+## Ideen von @niro.move (Pascal, 10.12.2026: «finde ich super», öffentliches Profil gelesen)
+Profil: «Hier, damit du lachst und ab und zu denkst: stimmt eigentlich.» Gym, Gewohnheiten, DJ. Beiträge mit der meisten Resonanz: Vorstellung «Falls du neu hier bist: Das bin ich», Routine-Reel (Supplements, wann und wie), Gesellschaft-Erwartungen-Text («Wie ein Mann sein sollte …»). Wiederkehrend: Balance-Karussells im Split-Screen («Ziele haben, ohne … »), Wochenend-Dump/Vlog, Musik/Sets.
+Ideen für @pascals.solutions (nicht abschreiben, eigene Texte und eigene Bilder):
+- **Balance-Karussell «Ohne …»** (Split-Screen oben/unten, `tools/carousel_split.py`), als Serie. Teil 1 geplant Sa 12.12. 13:33 (`2026-w51/balance-*.jpg`).
+- **«Falls du neu hier bist: Das bin ich»** als Karussell/Reel: Papa, Unternehmer, Geld einfach erklärt, Training, KI. Nur belegte Fakten.
+- **Routine-Reels** aus den Lifestyle-Clips (Morgen-Check, Smoothie, Training, Spaziergang) mit kurzem Nutzen-Text.
+- **Erwartungen-Karussell:** «Wie ein Unternehmer sein sollte …» / «Wie ein Papa sein sollte …» mit ehrlicher Pointe.
+- **Wochenend-Dump** aus Clips und Fotos (Küste, Berge, Gym, Familie).
+- **«Stimmt eigentlich»-Wahrheiten** über Geld und Alltag, kurz, mit Humor.
+- Bio-Ton lockerer: «Damit du schmunzelst und denkst: stimmt eigentlich.» als Vorschlag an Pascal, nicht selbst ändern.
+
 ## Regeln
 - Teilen-Aufruf («Schick das jemandem, der …») nur wo er natürlich passt, nicht in jedem Beitrag.
 - Reels: ab 27.11. als NORMALE Reels (share_to_feed=true, keine trial_params), erscheinen im Reels-Tab und im Profilraster (Pascals Entscheid vom 26.11.).
