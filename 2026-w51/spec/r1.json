@@ -1,0 +1,54 @@
+{
+ "label": "Ausreden-Übersetzer #4",
+ "bg": "assets/cafe.png",
+ "grad": false,
+ "blur": 8,
+ "dim": 0.38,
+ "cy": 860,
+ "hy": 1430,
+ "music": "calm",
+ "slides": [
+  {
+   "t": "Das verstehe ich sowieso nicht?",
+   "sub": "Vielleicht liegt es nicht an dir.",
+   "hl": [
+    "nicht an dir."
+   ],
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "t": "«Ich verstehe das sowieso nicht.»",
+   "size": 80
+  },
+  {
+   "t": "Übersetzt heisst das oft:",
+   "sub": "«Mir hat es nie jemand verständlich erklärt.»",
+   "size": 72
+  },
+  {
+   "t": "Und das stimmt.",
+   "sub": "Finanzen stehen in keinem Schulfach. Das ist kein Talent, das dir fehlt.",
+   "size": 78
+  },
+  {
+   "t": "Es sind ein paar Begriffe und eine Reihenfolge.",
+   "sub": "Mehr nicht.",
+   "hl": [
+    "Reihenfolge."
+   ],
+   "size": 72
+  },
+  {
+   "t": "Erster Schritt:",
+   "sub": "Schreib auf, was du schon hast. Konto, Pensionskasse, 3a, Versicherungen. Ohne zu bewerten.",
+   "size": 80
+  },
+  {
+   "t": "Welche Ausrede soll ich als Nächstes übersetzen? ↓",
+   "sub": "Folg mir für Teil 5.",
+   "size": 70,
+   "d": 3.5
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "label": "KI im Alltag",
+ "style": "ivory",
+ "music": "tech",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/office.jpg",
+   "t": "3 Aufgaben, die dir die KI am Montag abnimmt.",
+   "sub": "Ohne Programmierkenntnisse.",
+   "hl": [
+    "die KI"
+   ],
+   "size": 78,
+   "d": 3.2
+  },
+  {
+   "t": "1. Mails vorformulieren.",
+   "sub": "Gib ihr deine Stichworte, sie schreibt den Entwurf. Du liest nochmal drüber.",
+   "size": 78
+  },
+  {
+   "t": "2. Die Woche sortieren.",
+   "sub": "Sag ihr, welche Termine fix sind. Sie ordnet den Rest nach Wichtigkeit.",
+   "size": 78
+  },
+  {
+   "t": "3. Lange Texte verstehen.",
+   "sub": "Kopier ihn rein und frag: «Fass das in 5 Sätzen zusammen.»",
+   "size": 78
+  },
+  {
+   "t": "Wichtig:",
+   "sub": "Gib nie Passwörter, Kontodaten oder Namen von Kunden ein.",
+   "size": 96
+  },
+  {
+   "t": "Welche Aufgabe gibst du als Erstes ab? ↓",
+   "sub": "Folg mir für mehr KI im Alltag.",
+   "size": 72,
+   "d": 3.5
+  }
+ ]
+}

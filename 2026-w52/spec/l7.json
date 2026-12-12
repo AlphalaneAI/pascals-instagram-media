@@ -1,0 +1,32 @@
+{
+ "music": "lofi",
+ "segments": [
+  {
+   "clip": "280f0353.mov",
+   "ss": 8,
+   "d": 2.6,
+   "t": "Montag-Gang."
+  },
+  {
+   "clip": "d1eb8dea.mov",
+   "ss": 2,
+   "d": 2.4,
+   "t": "Treppe statt Lift.",
+   "hl": [
+    "Treppe"
+   ]
+  },
+  {
+   "clip": "copy_E234.mov",
+   "ss": 5,
+   "d": 2.4,
+   "t": "Stadt oder Natur? Ich will beides."
+  },
+  {
+   "clip": "1dcda675.mov",
+   "ss": 6,
+   "d": 2.4,
+   "t": "Welche Stadt hat dein Herz? ↓"
+  }
+ ]
+}
