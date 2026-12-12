@@ -54,6 +54,15 @@ Ideen für @pascals.solutions (nicht abschreiben, eigene Texte und eigene Bilder
 - Woche 1: 26.–30.11. täglich 19:33 (26.11. noch 18:30) (Do r1, Fr r2, Sa r3, So Karussell, Mo r5)
 - Ab Woche 2 (ab Di 1.12.): Mo/Mi/Fr je 2 Reels (13:33 + 19:33), Di/Do 1 Reel, 1 Karussell, 3 Storys (ohne Sticker). Zeiten nach 2 Wochen anhand der Daten anpassen.
 
+## Neuer Rhythmus ab Woche 52 (Pascal, 12.12.2026: «ein bisschen weniger posten, aber trotzdem regelmässig»)
+Gilt ab der Produktion am Di 15.12. für die Woche ab 21.12. Was für 14.–20.12. schon produziert ist, läuft normal weiter. Quelle: memory/POSTING-PLAN.md im Repo Moonshine-Solutions, Branch claude/exciting-bohr-xqnsyl.
+- **Pro Woche:** 4 Reels (19:33, inkl. Facebook-Schritt) und 2 Karussells (13:33, Sa/So). Statt 8 Reels, 1 Karussell, 3 Storys.
+- **Storys:** nur noch 2–3 pro Woche, nur als «neuen Beitrag teilen».
+- **Material:** Vorhandenes wiederverwenden (Drive-Fotos, Lifestyle-Videos, Gym-Videos, balance2 mit echten Fotos). Keine neuen Fotos von Pascal einplanen, die holen wir später nach.
+- **Qualität:** In der ersten Sekunde Pascal, Bewegung oder ein echtes Bild, keine reine Textfolie. Weniger Text-Vorlagen («3 Fehler», «Mythos-Check»). Persönliches und Humor bevorzugen (beste Reels: «true story», «−16 kg», «App gebaut»). Ein CTA pro Post, kein Werbe-Schluss, «PLAN» höchstens 1× pro Woche. Weniger Posts heisst: die Zeit in bessere Hooks stecken, nicht in mehr Varianten.
+- **Ziel:** 3-Sekunden-Skip-Rate unter 70 %, danach unter 65 % (Wochencheck).
+- Die Mengenangaben «8 Reels + 1 Karussell + 3 Storys» weiter oben gelten bis und mit Woche 51 (KW 51, bis 20.12.).
+
 ## Ziele
 10k Follower Ende 2026 unrealistisch (Start 2'244 am 25.11.2026). 100k Ende 2027 ambitioniert.
 
