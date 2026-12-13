@@ -24,7 +24,7 @@ Live erleben: Im kostenlosen Webinar zeigen Adrian und ich das System. Infos üb
 
 Jahrelang im Gym, kein Fortschritt. Dann −16 kg in 6 Monaten und eine eigene App. 💪
 
-Das ist die Geschichte hinter dem @krafttagebuch: Alles, was mir geholfen hat, steckt jetzt in einer App. Trainingsplan auf Knopfdruck, Kalorien per Foto, Rezepte und ein Coach, der dich dranbleiben lässt. 100 % kostenlos und aus der Schweiz.
+Das ist die Geschichte hinter dem @krafttagebuch: Alles, was mir geholfen hat, steckt jetzt in einer App. Trainingsplan auf Knopfdruck, Kalorien per Foto, Rezepte und ein Coach, der dich dranbleiben lässt. Jetzt kostenlos und aus der Schweiz.
 
 Danke @strallashiftcoaching für die Unterstützung auf meinem Weg 🙏
 

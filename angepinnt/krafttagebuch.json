@@ -79,12 +79,13 @@
    "ib": 110
   },
   {
-   "tag": "Kostenlos",
-   "t": "100 % gratis. Kein Abo. Keine Werbung.",
+   "tag": "Jetzt gratis",
+   "t": "Jetzt gratis starten.",
    "hl": [
-    "100 % gratis."
+    "Jetzt gratis starten."
    ],
    "list": [
+    "Keine Werbung.",
     "Aus der Schweiz.",
     "iPhone, Android und Computer.",
     "Kein Tracking, deine Daten bleiben deine."
