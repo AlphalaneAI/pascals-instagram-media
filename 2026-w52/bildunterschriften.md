@@ -1,10 +1,34 @@
-# Woche 4 (KW 52) – Lifestyle-Entwürfe (erste drei Reels aus «Lifestyle-Videos»)
+# Woche 4 (KW 52) – Plan und Bildunterschriften (21.12. – 27.12.)
 
-Entwurf zur Freigabe, noch NICHT eingeplant. Reine Lifestyle-Reels ohne Finanzthema, kurz (9 s), mit Musik. Die restlichen Reels der Woche plant die Wochenplanung am Mo 14.12. nach dem Kurswechsel (PLAN.md).
+Entwurf zur Freigabe, noch NICHT eingeplant. Erste Woche im neuen Rhythmus (PLAN.md, «Neuer Rhythmus ab Woche 52»): 4 Reels, 2 Karussells, 3 Storys. Alles aus vorhandenem Material, keine neuen Fotos von Pascal.
+
+| Datum | Zeit | Datei | Typ |
+|---|---|---|---|
+| Mo 21.12. | 19:33 | l3.mp4 | Reel «Meeting Nummer 7» (Humor, Musik tech) |
+| Mo 21.12. | ca. 20:00 | – | Story: neuen Beitrag teilen (l3) |
+| Mi 23.12. | 19:33 | l1.mp4 | Reel «Büro-Tage. Meer-Tage.» (Musik lofi) |
+| Fr 25.12. | 19:33 | l5.mp4 | Reel «Schweiz, du bist unfair schön» (Musik lift) |
+| Sa 26.12. | 13:33 | karussell-sa-1…7.jpg | Karussell «Stimmt eigentlich» (Foto Küste, Ton Navy) |
+| Sa 26.12. | ca. 14:00 | – | Story: neuen Beitrag teilen (Karussell) |
+| So 27.12. | 13:33 | karussell-so-1…7.jpg | Karussell «Mein Jahr 2026» (Foto See, Ton Salbei) |
+| So 27.12. | 19:33 | l6.mp4 | Reel «Training schlägt jede Ausrede» (Musik tech) |
+| So 27.12. | ca. 20:00 | – | Story: neuen Beitrag teilen (l6) |
+
+Facebook: jedes Reel zusätzlich als Reel (gleiche Caption, «Link in Bio» ersetzt durch https://moonshine-solutions.com/links), Karussells als Slideshow-Reel (karussell-sa-facebook.mp4, karussell-so-facebook.mp4).
+Reserve (fertig, nicht eingeplant): l2 «Morgen-Check», l4 «Kein Wecker. Kein Postfach.», l7 «Montag-Gang».
+Offen: Die Storys «neuen Beitrag teilen» lassen sich über Windsor nicht als Share anlegen. Entweder tippt Pascal sie selbst in der App oder wir ersetzen sie durch eine Bild-Story (tools/story.py).
 
 ---
 
-## l1 – Büro-Tage. Meer-Tage.
+## l3 – Meeting Nummer 7 (Mo 21.12., 19:33)
+
+Wenn dein Kalender sagt: Meeting Nummer 7. 😅 Was ist dein Meeting-Rekord an einem Tag?
+
+#meetings #bürohumor #unternehmerleben #lifestyle #papaleben
+
+---
+
+## l1 – Büro-Tage. Meer-Tage. (Mi 23.12., 19:33)
 
 Büro-Tage. Meer-Tage. Welche zählst du mehr? 🌊
 
@@ -14,33 +38,7 @@ Schreib mir deine Zahl in die Kommentare 👇
 
 ---
 
-## l2 – Morgen-Check
-
-Smoothie statt Snooze. ☀️ Wie startest du in den Tag?
-
-#morgenroutine #smoothie #gesundleben #lifestyle #fitnessalltag
-
----
-
-## l3 – Meeting Nummer 7
-
-Wenn dein Kalender sagt: Meeting Nummer 7. 😅 Was ist dein Meeting-Rekord an einem Tag?
-
-#meetings #bürohumor #unternehmerleben #lifestyle #papaleben
-
----
-
-## l4 – Kein Wecker. Kein Postfach.
-
-Wann warst du zuletzt so entspannt? 🌊 Kein Wecker. Kein Postfach. Nur Meer und Zeit.
-
-Wo tankst du auf? 👇
-
-#lifestyle #meer #entspannung #freiheit #papaleben
-
----
-
-## l5 – Schweiz, du bist unfair schön
+## l5 – Schweiz, du bist unfair schön (Fr 25.12., 19:33)
 
 Schweiz, du bist unfair schön. 🇨🇭 Berge, Schnee, Sonne. Was war dein schönster Ausblick?
 
@@ -48,20 +46,32 @@ Schweiz, du bist unfair schön. 🇨🇭 Berge, Schnee, Sonne. Was war dein sch�
 
 ---
 
-## l6 – Training schlägt jede Ausrede
+## Karussell Sa – Stimmt eigentlich (Sa 26.12., 13:33)
 
-Training schlägt jede Ausrede. 💪 Dein Park ist dein Gym, ein Abo brauchst du dafür nicht.
+Stimmt eigentlich: 5 Wahrheiten über Geld und Alltag, die keiner laut sagt. 😅
 
-Wo trainierst du am liebsten? 👇 Und wenn du einen Plan willst: @krafttagebuch.
+Welche stimmt bei dir am meisten? Schreib mir die Nummer in die Kommentare 👇
 
-#training #krafttraining #fitnessalltag #outdoorworkout #krafttagebuch
+#stimmteigentlich #finanzbildung #alltag #papaleben #lifestyle
 
 ---
 
-## l7 – Stadt oder Natur?
+## Karussell So – Mein Jahr 2026 (So 27.12., 13:33)
 
-Montag-Gang, Treppe statt Lift, Stadt oder Natur? Ich will beides. 🏙️🌲 Welche Stadt hat dein Herz?
+Mein Jahr 2026 in 5 Dingen. 🤍 Eins davon: −16 kg in 6 Monaten und eine eigene App, das @krafttagebuch.
 
-#stadtleben #naturliebe #lifestyle #montagsmotivation #schweiz
+Was nimmst du aus 2026 mit? Ich lese alles 👇
+
+#jahresrückblick #papaleben #unternehmerleben #lifestyle #schweiz
+
+---
+
+## l6 – Training schlägt jede Ausrede (So 27.12., 19:33)
+
+Training schlägt jede Ausrede. 💪 Dein Park ist dein Gym, ein Abo brauchst du dafür nicht.
+
+Wo trainierst du am liebsten? 👇
+
+#training #krafttraining #fitnessalltag #outdoorworkout #krafttagebuch
 
 ---
