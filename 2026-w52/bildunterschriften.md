@@ -16,7 +16,7 @@ Entwurf zur Freigabe, noch NICHT eingeplant. Erste Woche im neuen Rhythmus (PLAN
 
 Facebook: jedes Reel zusätzlich als Reel (gleiche Caption, «Link in Bio» ersetzt durch https://moonshine-solutions.com/links), Karussells als Slideshow-Reel (karussell-sa-facebook.mp4, karussell-so-facebook.mp4).
 Reserve (fertig, nicht eingeplant): l2 «Morgen-Check», l4 «Kein Wecker. Kein Postfach.», l7 «Montag-Gang».
-Offen: Die Storys «neuen Beitrag teilen» lassen sich über Windsor nicht als Share anlegen. Entweder tippt Pascal sie selbst in der App oder wir ersetzen sie durch eine Bild-Story (tools/story.py).
+Entschieden (Pascal, 17.12.): Die 3 Storys «neuen Beitrag teilen» (Mo 21.12., Sa 26.12., So 27.12.) tippt Pascal selbst in der App. Kein Windsor-Auftrag dafür.
 
 ---
 
