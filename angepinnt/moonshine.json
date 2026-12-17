@@ -1,0 +1,95 @@
+{
+ "theme": {
+  "bg": "#0A0A0C",
+  "accent": "#C9A961",
+  "accent2": "#E0C77A",
+  "mark": "moonshine-logo-gross.png",
+  "mark_alpha": 0.22,
+  "mark_size": 700
+ },
+ "logo": {
+  "file": "ms-mond.png",
+  "h": 100,
+  "text": "MOONSHINE SOLUTIONS"
+ },
+ "cover": {
+  "photo": "office.jpg",
+  "yb": 0.15,
+  "kicker": "Meine Firmen · Moonshine Solutions",
+  "title": "Ich wollte nicht mein ganzes Leben nur für Geld arbeiten.",
+  "hl": [
+   "nur für Geld arbeiten."
+  ]
+ },
+ "slides": [
+  {
+   "tag": "Wie alles anfing",
+   "t": "Ein 9-to-5-Job. Und die Frage: War das alles?",
+   "hl": [
+    "War das alles?"
+   ],
+   "body": "Es gab Zeiten, in denen mich meine finanzielle Situation vor grosse Herausforderungen gestellt hat. Das Hamsterrad schien mich zu ersticken."
+  },
+  {
+   "tag": "Was ich geändert habe",
+   "t": "Ich wollte verstehen, wie Geld für mich arbeiten kann.",
+   "hl": [
+    "für mich arbeiten"
+   ],
+   "body": "Also habe ich mich intensiv mit Vorsorge, Inflationsschutz, Steueroptimierung und Vermögensaufbau beschäftigt."
+  },
+  {
+   "tag": "Warum es mir wichtig ist",
+   "t": "Als Papa weiss ich: Finanzielle Stabilität ist Ruhe für die ganze Familie.",
+   "hl": [
+    "Ruhe"
+   ]
+  },
+  {
+   "tag": "Daraus entstand",
+   "t": "Moonshine Solutions.",
+   "hl": [
+    "Moonshine"
+   ],
+   "size": 84,
+   "body": "Unser Prinzip: Zuerst verstehen wir deine Situation. Erst dann reden wir über Lösungen. Ohne Verkaufsdruck, ohne Fachchinesisch."
+  },
+  {
+   "tag": "Was wir bieten",
+   "t": "Klarheit statt Hoffnung.",
+   "list": [
+    "Kostenloser Finanz- und Vorsorgecheck: 14 Fragen, 3 Minuten, Erstanalyse per E-Mail.",
+    "Vorsorge: auch verlorenes Pensionskassengeld finden.",
+    "Vermögensaufbau mit Immobilien und Edelmetallen.",
+    "Persönliche Begleitung aus Schmitten FR."
+   ],
+   "note": "Allgemeine Information, keine Anlageberatung. Jede Anlage ist mit Risiken verbunden."
+  },
+  {
+   "tag": "Was Kunden sagen",
+   "t": "500+ Menschen begleitet.",
+   "hl": [
+    "500+"
+   ],
+   "quote": {
+    "text": "Ich wurde zu keiner Zeit gedrängt oder komisch behandelt, weil ich noch unsicher war. Mir wurden stets meine Fragen beantwortet … Ich kann Pascal sehr empfehlen!",
+    "src": "Bewertung auf Trustpilot, Juli 2025",
+    "h": 470
+   }
+  },
+  {
+   "tag": "Dein erster Schritt",
+   "t": "Wo stehst du finanziell?",
+   "hl": [
+    "Wo stehst du"
+   ],
+   "body": "Finde es in 3 Minuten heraus. Kostenlos, vertraulich und ohne Verpflichtung.",
+   "cta": {
+    "photo": "office.jpg",
+    "text": "Zum kostenlosen Finanzcheck",
+    "sub": "→ Link in meiner Bio"
+   },
+   "note": "Allgemeine Information, keine Anlageberatung."
+  }
+ ]
+}

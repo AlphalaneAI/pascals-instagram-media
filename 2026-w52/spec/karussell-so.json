@@ -1,0 +1,12 @@
+{
+ "cover": {"photo": "assets/fotos/see-sonnenuntergang.jpg", "yb": 0.05, "kicker": "Mein Jahr 2026:", "title": "5 Dinge, die ich mitnehme.", "y": 960},
+ "items": [
+  {"t": "Ich bin 31 geworden. «Später» ist trotzdem kein Datum.", "s": "Was du willst, bekommt einen Tag im Kalender."},
+  {"t": "−16 kg in 6 Monaten. Nicht über Nacht, sondern Woche für Woche.", "s": "Regelmässig schlägt perfekt."},
+  {"t": "Ich habe eine App gebaut, ohne Programmierer zu sein.", "s": "Das @krafttagebuch ist aus meinem eigenen Training entstanden."},
+  {"t": "Papa sein heisst: Der Kalender muss sich manchmal fügen.", "s": "Die wichtigsten Termine stehen nie in einer Einladung."},
+  {"t": "Zuerst Klarheit, dann Entscheidungen.", "s": "Das gilt für Geld, Training und das neue Jahr."}
+ ],
+ "end": {"photo": "assets/fotos/kueste-selfie.jpg", "title": "Was nimmst du aus 2026 mit?", "sub": "Schreib es mir in die Kommentare ↓", "cta": "Ich lese alles."},
+ "tone": "sage"
+}
