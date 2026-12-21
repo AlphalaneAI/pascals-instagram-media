@@ -1,12 +1,41 @@
 {
- "cover": {"photo": "assets/fotos/wald.jpg", "yb": 0.1, "kicker": "Neujahr:", "title": "5 Vorsätze, die wirklich halten.", "y": 900},
+ "cover": {
+  "photo": "assets/fotos/wald.jpg",
+  "yb": 0.1,
+  "kicker": "Neujahr:",
+  "title": "5 Vorsätze, die wirklich halten.",
+  "y": 900
+ },
  "items": [
-  {"t": "Klein statt gross.", "s": "Ein Schritt pro Woche schlägt zehn Vorsätze, die im Februar vergessen sind."},
-  {"t": "Aufschreiben statt hoffen.", "s": "Training, Ausgaben, Fortschritt: Was du notierst, siehst du."},
-  {"t": "Automatisch statt Willenskraft.", "s": "Ein Dauerauftrag auf ein Sparkonto nimmt dir die Entscheidung ab."},
-  {"t": "Fixer Termin statt irgendwann.", "s": "30 Minuten im Kalender für Geld, 3× pro Woche fürs Training."},
-  {"t": "Nach 3 Monaten prüfen.", "s": "Passt der Vorsatz noch? Dann anpassen statt aufgeben."}
+  {
+   "t": "Klein statt gross.",
+   "s": "Ein Schritt pro Woche schlägt zehn Vorsätze, die im Februar vergessen sind."
+  },
+  {
+   "t": "Aufschreiben statt hoffen.",
+   "s": "Training, Ausgaben, Fortschritt: Was du notierst, siehst du."
+  },
+  {
+   "t": "Automatisch statt Willenskraft.",
+   "s": "Ein Dauerauftrag auf ein Sparkonto nimmt dir die Entscheidung ab."
+  },
+  {
+   "t": "Fixer Termin statt irgendwann.",
+   "s": "30 Minuten im Kalender für Geld, 3× pro Woche fürs Training."
+  },
+  {
+   "t": "Nach 3 Monaten prüfen.",
+   "s": "Passt der Vorsatz noch? Dann anpassen statt aufgeben."
+  }
  ],
- "end": {"photo": "assets/fotos/felsen-schritt.jpg", "title": "Welcher Vorsatz ist deiner?", "sub": "Schreib mir die Nummer in die Kommentare ↓", "cta": "Und speichere dir das für den 1. Januar."},
+ "end": {
+  "photo": "assets/fotos/felsen-schritt.jpg",
+  "title": "Welcher Vorsatz ist deiner?",
+  "sub": "Schreib mir die Nummer in die Kommentare ↓",
+  "cta": "Und speichere dir das für den 1. Januar.",
+  "fx": 0.57,
+  "fy": 0.5,
+  "zoom": 0.72
+ },
  "tone": "gold"
 }

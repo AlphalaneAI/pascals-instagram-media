@@ -48,7 +48,12 @@ for i,it in enumerate(spec['items']):
         fi=pose(it['fig'],720); im.paste(fi,(W-fi.width-40,H-fi.height-60),fi)
     d.text((90,1250),'@pascals.solutions',font=F('m',30),fill=MU); im.save(f'{out}/{pre}-{i+2}.jpg',quality=92)
 e=spec['end']; im=Image.new('RGB',(W,H),INK); d=ImageDraw.Draw(im)
-p=cover(Image.open(os.path.join(ROOT,e['photo'])).convert('RGB'),420,420,0.1); m=Image.new('L',(420,420),0); ImageDraw.Draw(m).ellipse([0,0,419,419],fill=255)
+def focus(img,fx,fy,zoom,size=420):  # Ausschnitt um Mittelpunkt (fx,fy in 0-1), zoom = Seitenlänge als Anteil der kürzeren Bildseite
+    side=int(zoom*min(img.width,img.height)); cx=int(fx*img.width); cy=int(fy*img.height)
+    x=min(max(0,cx-side//2),img.width-side); y=min(max(0,cy-side//2),img.height-side)
+    return img.crop((x,y,x+side,y+side)).resize((size,size),Image.LANCZOS)
+_ep=Image.open(os.path.join(ROOT,e['photo'])).convert('RGB')
+p=focus(_ep,e['fx'],e['fy'],e.get('zoom',0.7)) if 'fx' in e else cover(_ep,420,420,0.1); m=Image.new('L',(420,420),0); ImageDraw.Draw(m).ellipse([0,0,419,419],fill=255)
 im.paste(p,(330,170),m); d.ellipse([326,166,754,594],outline=GOLDL,width=6); y=690
 for ln in wrap(d,e['title'],F('b',64),900): d.text((W/2,y),ln,font=F('b',64),fill=IVORY,anchor='ma'); y+=78
 y+=30

@@ -58,7 +58,7 @@ Allgemeine Information, keine Anlageberatung.
 
 ## Karussell So – Falls du neu hier bist: Das bin ich (So 3.1., 13:33)
 
-Falls du neu hier bist: Das bin ich. 👋 Pascal, 31, Papa aus der Schweiz. Ich leite @moonshine.solutions, habe 16 kg abgenommen und mit dem @krafttagebuch eine eigene App gebaut.
+Falls du neu hier bist: Das bin ich. 👋 Pascal, 31, geschiedener Papa aus der Schweiz. Ich leite @moonshine.solutions, habe 16 kg abgenommen und mit dem @krafttagebuch eine eigene App gebaut.
 
 Was möchtest du von mir sehen? Ich lese alles 👇
 

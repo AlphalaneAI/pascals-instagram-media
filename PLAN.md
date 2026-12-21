@@ -63,6 +63,12 @@ Gilt ab der Produktion am Di 15.12. für die Woche ab 21.12. Was für 14.–20.1
 - **Ziel:** 3-Sekunden-Skip-Rate unter 70 %, danach unter 65 % (Wochencheck).
 - Die Mengenangaben «8 Reels + 1 Karussell + 3 Storys» weiter oben gelten bis und mit Woche 51 (KW 51, bis 20.12.).
 
+## Serie «Papa, aber getrennt» (Pascal, 21.12.2026: «ich bin geschiedener Papa, das könnte man erwähnen und ab und zu Beiträge dazu machen»)
+Belegter Fakt (von Pascal bestätigt): Pascal ist geschiedener Papa. Zielgruppe: andere getrennte und geschiedene Väter in der Schweiz. In «Das bin ich» (KW53) wird es erwähnt.
+- **Themen:** Finanzen (zwei Haushalte, Budget nach der Trennung, Unterhalt verständlich, Vorsorge nicht vergessen), Zeit (Wochenenden und Betreuungstage planen), Qualitätszeit mit den Kindern (kleine Rituale statt Programm), Feiertage und Übergaben, Schuldgefühle und Alleinsein, Training als Ausgleich, Kommunikation.
+- **Regeln:** Nichts über die Ex-Partnerin, kein Schlechtreden, keine Details zu Konflikten. Keine Kinderfotos, keine Namen und Alter der Kinder ohne Pascals Freigabe im Einzelfall. Kein Rechtsrat (bei Recht/Unterhalt: «Allgemeine Information, im Einzelfall Fachperson fragen»), Finanzen nur als allgemeine Information ohne Renditeversprechen. Ehrlich und warm, keine Opferrolle, kein Dramatisieren.
+- **Rhythmus:** höchstens 1 Beitrag pro Woche aus der Serie, zuerst testen (Skip-Rate und Kommentare), dann ausbauen. Beiträge vor dem Einplanen von Pascal freigeben lassen, weil persönlich.
+
 ## Ziele
 10k Follower Ende 2026 unrealistisch (Start 2'244 am 25.11.2026). 100k Ende 2027 ambitioniert.
 
