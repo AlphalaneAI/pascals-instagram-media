@@ -1,0 +1,12 @@
+{
+ "cover": {"photo": "assets/fotos/anzug-gehend.jpg", "yb": 0.05, "kicker": "Falls du neu hier bist:", "title": "Das bin ich.", "y": 960},
+ "items": [
+  {"t": "Ich bin Pascal, 31, Papa aus der Schweiz.", "s": "Hier teile ich, was bei Geld, Gesundheit und Familie wirklich hilft."},
+  {"t": "Ich leite Moonshine Solutions.", "s": "Wir zeigen Menschen, wo sie finanziell stehen. Zuerst Klarheit, dann Lösungen."},
+  {"t": "−16 kg in 6 Monaten.", "s": "Nicht über Nacht, sondern Woche für Woche."},
+  {"t": "Ich habe eine App gebaut, ohne Programmierer zu sein.", "s": "Das @krafttagebuch ist aus meinem eigenen Training entstanden."},
+  {"t": "Ehrlich statt perfekt.", "s": "Ich zeige auch, was nicht klappt."}
+ ],
+ "end": {"photo": "assets/fotos/office.jpg", "title": "Was möchtest du von mir sehen?", "sub": "Schreib es mir in die Kommentare ↓", "cta": "Ich lese alles."},
+ "tone": "navy"
+}
