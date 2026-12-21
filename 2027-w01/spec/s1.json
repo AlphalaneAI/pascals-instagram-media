@@ -1,0 +1,10 @@
+{
+ "music": "lofi",
+ "slides": [
+  {"style": "photo", "bg": "assets/fotos/see-sonnenuntergang.jpg", "t": "Du musst am Wochenende nicht den Freizeitpark ersetzen.", "size": 78, "d": 3.4},
+  {"style": "photo", "bg": "assets/fotos/wald.jpg", "t": "Pizza. Ein Spiel. Dein Handy weg.", "size": 84, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/office.jpg", "t": "Oft ist das alles, was Kinder wollen: dich.", "size": 80, "d": 3.2},
+  {"style": "photo", "bg": "assets/fotos/anzug-gehend.jpg", "t": "Geteilte Zeit zählt nicht weniger.", "size": 84, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/kueste-selfie.jpg", "t": "Was macht ihr am liebsten zusammen?", "size": 80, "d": 3.4}
+ ]
+}

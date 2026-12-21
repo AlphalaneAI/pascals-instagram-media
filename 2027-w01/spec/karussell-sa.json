@@ -1,0 +1,12 @@
+{
+ "cover": {"photo": "assets/fotos/office.jpg", "yb": 0.2, "kicker": "Papa, aber getrennt:", "title": "Zwei Haushalte, ein Einkommen.", "y": 920},
+ "items": [
+  {"t": "Alle Fixkosten aufschreiben. Beide Haushalte.", "s": "Miete, Strom, Versicherungen, Abos: Was ist neu, was kostet jetzt doppelt?"},
+  {"t": "Einen Betrag pro Betreuungstag einplanen.", "s": "Essen, Ausflüge, Kleider. So wird es planbar statt stressig."},
+  {"t": "Die Vorsorge nicht vergessen.", "s": "Pensionskasse und 3. Säule nach einer Trennung prüfen. Im Einzelfall mit einer Fachperson."},
+  {"t": "Einen kleinen Puffer aufbauen.", "s": "Ein fester Betrag pro Monat für Unerwartetes, auch wenn er klein ist."},
+  {"t": "Nicht alles allein lösen.", "s": "Eine neutrale zweite Meinung hilft, besonders bei grossen Entscheidungen."}
+ ],
+ "end": {"photo": "assets/fotos/kueste-selfie.jpg", "title": "Was war bei dir die grösste Umstellung?", "sub": "Schreib es mir in die Kommentare ↓", "cta": "Und speichere dir das, wenn es dir hilft."},
+ "tone": "navy"
+}
