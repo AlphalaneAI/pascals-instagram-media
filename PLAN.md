@@ -129,6 +129,8 @@ Belegter Fakt (von Pascal bestätigt): Pascal ist geschiedener Papa. Zielgruppe:
 - angepinnt/: Karussells Alphalane, Krafttagebuch, Moonshine (je 8 Bilder), Specs *.json, Werkzeug tools/pinned.py, Texte bildunterschriften.md. Anpinnen kann nur Pascal in der App.
 - 1.12.: Fake-Konto pascals.solutionss von Pascal über das Instagram-Formular gemeldet.
 - 21.12. 19:33: Reel l3 «Meeting Nummer 7» IG Media 18246276568316286 (Timeout, dann «identical request already completed») + Facebook 247693705095520_122342233748224192
+- 21.12. 20:05: Story «Montag» IG Media 18510984619101679
+- 23.12. 19:33: Reel l1 «Büro-Tage. Meer-Tage.» IG Media 18122484224585528 + Facebook 247693705095520_122342640668224192 (ohne Timeout)
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
