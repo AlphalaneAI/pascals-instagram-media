@@ -131,6 +131,7 @@ Belegter Fakt (von Pascal bestätigt): Pascal ist geschiedener Papa. Zielgruppe:
 - 21.12. 19:33: Reel l3 «Meeting Nummer 7» IG Media 18246276568316286 (Timeout, dann «identical request already completed») + Facebook 247693705095520_122342233748224192
 - 21.12. 20:05: Story «Montag» IG Media 18510984619101679
 - 23.12. 19:33: Reel l1 «Büro-Tage. Meer-Tage.» IG Media 18122484224585528 + Facebook 247693705095520_122342640668224192 (ohne Timeout)
+- 25.12. 19:33: Reel l5 «Schweiz, du bist unfair schön» IG Media 18066166811577420 + Facebook 247693705095520_122343000692224192 (ohne Timeout)
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
