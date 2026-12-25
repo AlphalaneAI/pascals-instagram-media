@@ -1,0 +1,96 @@
+{
+ "imgdir": "/tmp/claude-0/-home-user-Moonshine-Solutions/7adac36a-570b-57cd-99eb-1cc56ff85192/scratchpad/pairs",
+ "slides": [
+  {
+   "top": {
+    "img": "office.jpg",
+    "cy": 0.28,
+    "t": "Unternehmer sein,",
+    "al": "r",
+    "ty": 0.72
+   },
+   "bottom": {
+    "img": "coast.jpg",
+    "cy": 0.42,
+    "t": "ohne den Moment zu verpassen.",
+    "al": "l",
+    "ty": 0.66
+   }
+  },
+  {
+   "top": {
+    "img": "gym.jpg",
+    "cy": 0.62,
+    "t": "Training,",
+    "al": "l",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "essen.jpg",
+    "cy": 0.4,
+    "t": "ohne den Genuss zu verlieren.",
+    "al": "r",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "anzug.jpg",
+    "cy": 0.38,
+    "t": "Ehrgeiz,",
+    "al": "l",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "stroller.jpg",
+    "cy": 0.72,
+    "t": "ohne die Familie zu vergessen.",
+    "al": "r",
+    "ty": 0.68
+   }
+  },
+  {
+   "top": {
+    "img": "sun.jpg",
+    "cy": 0.3,
+    "cx": 0.3,
+    "t": "Hart arbeiten,",
+    "al": "r",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "bench.jpg",
+    "cy": 0.32,
+    "t": "ohne das Leben zu verschieben.",
+    "al": "l",
+    "ty": 0.66
+   }
+  },
+  {
+   "top": {
+    "img": "skyline.jpg",
+    "cy": 0.42,
+    "t": "Stil haben,",
+    "al": "r",
+    "ty": 0.74
+   },
+   "bottom": {
+    "img": "berge.jpg",
+    "cy": 0.36,
+    "t": "ohne sich zu verstellen.",
+    "al": "l",
+    "ty": 0.68
+   }
+  },
+  {
+   "single": {
+    "img": "coast2.jpg",
+    "cy": 0.45,
+    "t": "Der grösste Luxus?\n\nWenn ein ganz normaler Mittwoch sich nach Freiheit anfühlt.",
+    "al": "c",
+    "ty": 0.66,
+    "fs": 54
+   }
+  }
+ ]
+}

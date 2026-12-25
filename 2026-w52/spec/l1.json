@@ -1,0 +1,33 @@
+{
+ "music": "lofi",
+ "segments": [
+  {
+   "clip": "IMG_0064.mov",
+   "ss": 0.6,
+   "d": 2.2,
+   "t": "Büro-Tage."
+  },
+  {
+   "clip": "IMG_6838.mov",
+   "ss": 0.3,
+   "d": 2.4,
+   "t": "Meer-Tage.",
+   "hl": [
+    "Meer-Tage."
+   ]
+  },
+  {
+   "clip": "IMG_6673.mov",
+   "ss": 0.5,
+   "d": 2.3,
+   "t": "Welche zählst du mehr?"
+  },
+  {
+   "clip": "IMG_8953.mov",
+   "ss": 0,
+   "d": 1.8,
+   "cx": 0.3,
+   "t": "Mehr davon? Folg mir."
+  }
+ ]
+}
