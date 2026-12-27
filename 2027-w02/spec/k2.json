@@ -1,0 +1,33 @@
+{
+ "music": "tech",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/wald.jpg",
+   "t": "Januar-Gym ist voll.",
+   "size": 92,
+   "d": 3.0
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/wald.jpg",
+   "t": "Plan B: früh hin, kurz und mit Plan.",
+   "size": 80,
+   "d": 3.3
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/felsen-schritt.jpg",
+   "t": "45 Minuten. 3 Übungen. Gewichte aufschreiben.",
+   "size": 74,
+   "d": 3.6
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/felsen-schritt.jpg",
+   "t": "Welche Zeit passt bei dir?",
+   "size": 84,
+   "d": 3.0
+  }
+ ]
+}

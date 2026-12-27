@@ -1,0 +1,33 @@
+{
+ "music": "lift",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/anzug-gehend.jpg",
+   "t": "Montag: Ich ändere mein Leben.",
+   "size": 84,
+   "d": 3.0
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/see-sonnenuntergang.jpg",
+   "t": "Mittwoch: Ich ändere es nächste Woche.",
+   "size": 78,
+   "d": 3.2
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/kueste-selfie.jpg",
+   "t": "Freitag: Pizza.",
+   "size": 110,
+   "d": 2.6
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/office.jpg",
+   "t": "Welcher Tag bist du gerade?",
+   "size": 80,
+   "d": 3.2
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "label": "Papa, aber getrennt",
+ "music": "calm",
+ "slides": [
+  {
+   "t": "Die Kinder sind weg. Die Wohnung ist still.",
+   "size": 78,
+   "fig": "nachdenklich",
+   "d": 3.6
+  },
+  {
+   "t": "1. Kurz rausgehen.",
+   "sub": "Ein Spaziergang holt dich aus dem Kopf.",
+   "size": 76,
+   "fig": "joggen"
+  },
+  {
+   "t": "2. Etwas Warmes kochen.",
+   "sub": "Nicht nur Toast im Stehen.",
+   "size": 76,
+   "fig": "winter_kaffee"
+  },
+  {
+   "t": "3. Jemanden anrufen.",
+   "sub": "Einen Freund, deine Eltern, irgendwen.",
+   "size": 76,
+   "fig": "smartphone"
+  },
+  {
+   "t": "Wie gehst du mit dem Abend danach um?",
+   "size": 74,
+   "fig": "winkt",
+   "d": 3.6
+  }
+ ]
+}
