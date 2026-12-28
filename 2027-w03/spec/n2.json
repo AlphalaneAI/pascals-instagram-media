@@ -1,0 +1,33 @@
+{
+ "music": "tech",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/office.jpg",
+   "t": "Mittwoch, 14 Uhr.",
+   "size": 92,
+   "d": 2.6
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/office.jpg",
+   "t": "Du brauchst eine Pause. Nicht noch einen Kaffee.",
+   "size": 74,
+   "d": 3.4
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/wald.jpg",
+   "t": "10 Minuten raus. Handy in der Tasche.",
+   "size": 76,
+   "d": 3.4
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/wald.jpg",
+   "t": "Wie machst du Pause?",
+   "size": 88,
+   "d": 3.0
+  }
+ ]
+}

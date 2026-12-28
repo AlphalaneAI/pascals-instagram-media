@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/office.jpg",
+  "yb": 0.2,
+  "kicker": "Geld:",
+  "title": "5 Fragen, bevor du ein Abo behältst.",
+  "y": 920
+ },
+ "items": [
+  {
+   "t": "Habe ich es diesen Monat benutzt?",
+   "s": "Wenn nein, ist es ein Kandidat zum Kündigen."
+  },
+  {
+   "t": "Würde ich es heute neu abschliessen?",
+   "s": "Alte Entscheide dürfen überprüft werden."
+  },
+  {
+   "t": "Gibt es eine günstigere Variante?",
+   "s": "Oft reicht ein kurzer Vergleich."
+  },
+  {
+   "t": "Wann läuft die Kündigungsfrist?",
+   "s": "Trag das Datum in den Kalender ein."
+  },
+  {
+   "t": "Was mache ich mit dem gesparten Betrag?",
+   "s": "Gib ihm einen Zweck, sonst verschwindet er."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/wald.jpg",
+  "fx": 0.5,
+  "fy": 0.33,
+  "zoom": 0.55,
+  "title": "Welches Abo kündigst du zuerst?",
+  "sub": "Schreib es in die Kommentare ↓",
+  "cta": "Und speichere dir das für den nächsten Monatsanfang."
+ },
+ "tone": "ivory"
+}

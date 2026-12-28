@@ -1,0 +1,25 @@
+[
+ {
+  "name": "story-mo",
+  "label": "Heute auf meinem Profil",
+  "t": "Budget in 10 Minuten.",
+  "sub": "Neues Reel auf meinem Profil.",
+  "tone": "ivory",
+  "fig": "laptop"
+ },
+ {
+  "name": "story-sa",
+  "label": "Heute auf meinem Profil",
+  "t": "5 Fragen, bevor du ein Abo behältst.",
+  "sub": "Neues Karussell. Welches kündigst du?",
+  "tone": "sage"
+ },
+ {
+  "name": "story-so",
+  "label": "Heute auf meinem Profil",
+  "t": "Der 20-Minuten-Plan für volle Wochen.",
+  "sub": "Neues Karussell. Wann hast du 20 Minuten?",
+  "tone": "gold",
+  "fig": "hantel"
+ }
+]

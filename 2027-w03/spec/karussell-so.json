@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/felsen-schritt.jpg",
+  "yb": 0.1,
+  "kicker": "Training:",
+  "title": "Der 20-Minuten-Plan für volle Wochen.",
+  "y": 940
+ },
+ "items": [
+  {
+   "t": "Aufwärmen, 3 Minuten.",
+   "s": "Gelenke bewegen, Puls hochfahren."
+  },
+  {
+   "t": "Beine, 5 Minuten.",
+   "s": "Kniebeugen oder Ausfallschritte, saubere Technik vor Tempo."
+  },
+  {
+   "t": "Oberkörper, 5 Minuten.",
+   "s": "Liegestütze oder Rudern, je nach Möglichkeit."
+  },
+  {
+   "t": "Rumpf, 5 Minuten.",
+   "s": "Plank und Käfer, ruhig atmen."
+  },
+  {
+   "t": "Aufschreiben, 2 Minuten.",
+   "s": "Was du aufschreibst, kannst du beim nächsten Mal steigern."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/anzug-gehend.jpg",
+  "fx": 0.5,
+  "fy": 0.4,
+  "zoom": 0.75,
+  "title": "Wann hast du 20 Minuten?",
+  "sub": "Schreib mir die Uhrzeit ↓",
+  "cta": "Und speichere dir das. Bei Beschwerden zuerst abklären."
+ },
+ "tone": "gold"
+}

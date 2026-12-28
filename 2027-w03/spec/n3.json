@@ -1,0 +1,33 @@
+{
+ "music": "lift",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/mittagessen.jpg",
+   "t": "Plan: früh ins Bett.",
+   "size": 92,
+   "d": 2.8
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/mittagessen.jpg",
+   "t": "22:47 Uhr: Kühlschrank offen.",
+   "size": 82,
+   "d": 3.2
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/see-sonnenuntergang.jpg",
+   "t": "Morgen wieder ein Plan. 😅",
+   "size": 84,
+   "d": 3.0
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/office.jpg",
+   "t": "Kennst du das auch?",
+   "size": 88,
+   "d": 2.8
+  }
+ ]
+}
