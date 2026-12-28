@@ -136,6 +136,8 @@ Belegter Fakt (von Pascal bestätigt): Pascal ist geschiedener Papa. Zielgruppe:
 - 26.12. 14:05: Story «Stimmt eigentlich» IG Media 18087082052769539
 - 27.12. 13:33: Karussell «Mein Jahr 2026» IG Media 18186560116437976 + Facebook 247693705095520_122343303890224192 (ohne Timeout)
 - 27.12. 19:33: Reel l6 «Training schlägt jede Ausrede» IG Media 18052565363836135 + Facebook 247693705095520_122343356138224192 (ohne Timeout)
+- 27.12. 20:05: Story «Sonntag» IG Media 17986863021067445
+- 28.12. 19:33: Reel l7 «Montag-Gang» IG Media 18385912813240289 + Facebook 247693705095520_122343530708224192 (ohne Timeout)
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
