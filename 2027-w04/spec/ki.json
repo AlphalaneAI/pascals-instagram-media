@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/kueste-selfie.jpg",
+  "yb": 0.2,
+  "kicker": "KI im Alltag:",
+  "title": "KI ersetzt nicht das Denken. Sie ersetzt das Tippen.",
+  "y": 900
+ },
+ "items": [
+  {
+   "t": "Tippen, formulieren, Entwürfe.",
+   "s": "Hier spart dir KI Zeit: bei allem, was du schon weisst und nur aufschreiben musst."
+  },
+  {
+   "t": "Entscheiden bleibt bei dir.",
+   "s": "Prüfen, gewichten, wissen, was du willst. Ohne Ziel liefert KI nur schnell etwas Falsches."
+  },
+  {
+   "t": "Häufigster Fehler: fragen wie bei Google.",
+   "s": "«Tipps Training» bringt wenig. Besser: Kontext, Ziel, Format."
+  },
+  {
+   "t": "Ein guter Prompt hat 3 Teile.",
+   "s": "Wer bin ich und was ist die Lage? Was soll rauskommen? In welcher Form?"
+  },
+  {
+   "t": "Dein Test.",
+   "s": "Könntest du es ohne KI erklären? Dann kannst du es delegieren. Wenn nicht: erst verstehen."
+  }
+ ],
+ "end": {
+  "photo": "assets/portrait.png",
+  "title": "Wofür nutzt du KI?",
+  "sub": "Schreib es mir in die Kommentare ↓",
+  "cta": "Speichere dir das für deinen nächsten Prompt.",
+  "fx": 0.5,
+  "fy": 0.45,
+  "zoom": 0.7
+ },
+ "tone": "navy"
+}

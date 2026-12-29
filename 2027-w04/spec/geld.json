@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/mittagessen.jpg",
+  "yb": 0.2,
+  "kicker": "Rechnen statt fühlen:",
+  "title": "Was kostet das in Arbeitszeit?",
+  "y": 900
+ },
+ "items": [
+  {
+   "t": "Die Rechnung (Beispiel).",
+   "s": "5'400 Franken netto, 40-Stunden-Woche: rund 31 Franken pro Stunde."
+  },
+  {
+   "t": "Ein Kaffee für 5.50.",
+   "s": "Rund 11 Minuten Arbeit."
+  },
+  {
+   "t": "Streaming für 19 Franken.",
+   "s": "Rund 37 Minuten Arbeit."
+  },
+  {
+   "t": "Essen zu zweit für 120.",
+   "s": "Rund 4 Stunden Arbeit."
+  },
+  {
+   "t": "Ein Handy für 1'000.",
+   "s": "Rund 4 Arbeitstage. Es geht nicht ums Verzichten, sondern ums bewusste Entscheiden."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/see-sonnenuntergang.jpg",
+  "title": "Setz deine Zahl ein.",
+  "sub": "Welcher Kauf war es dir nicht wert? ↓",
+  "cta": "Beispielrechnung, allgemeine Information.",
+  "fx": 0.42,
+  "fy": 0.36,
+  "zoom": 0.95
+ },
+ "tone": "gold"
+}

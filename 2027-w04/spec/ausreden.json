@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/wald.jpg",
+  "yb": 0.1,
+  "kicker": "Ausreden-Übersetzer #4:",
+  "title": "Was du sagst. Was du meinst.",
+  "y": 900
+ },
+ "items": [
+  {
+   "t": "«Ich fange am Montag an.»",
+   "s": "Heisst: Ich fange nicht an. Heute: 5 Minuten."
+  },
+  {
+   "t": "«Ich habe keine Zeit.»",
+   "s": "Heisst: Es ist mir noch nicht wichtig genug. Heute: 10 Minuten in den Kalender."
+  },
+  {
+   "t": "«Ich bin zu müde.»",
+   "s": "Heisst: zu wenig geschlafen, zu viel gescrollt. Heute: 20 Minuten früher ins Bett."
+  },
+  {
+   "t": "«Ich mache es, wenn ich bereit bin.»",
+   "s": "Heisst: Ich warte auf ein Gefühl, das nicht kommt. Heute: klein anfangen."
+  },
+  {
+   "t": "Niemand ist perfekt.",
+   "s": "Aber 5 Minuten schlagen 0."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/kueste-selfie.jpg",
+  "title": "Welche Ausrede kennst du?",
+  "sub": "Schreib sie mir in die Kommentare ↓",
+  "cta": "Und speichere dir das für den nächsten Montag.",
+  "fx": 0.5,
+  "fy": 0.3,
+  "zoom": 0.9
+ },
+ "tone": "sage"
+}

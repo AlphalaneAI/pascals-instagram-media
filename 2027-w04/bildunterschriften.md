@@ -23,3 +23,14 @@ Which one fits your day? Write your own in the comments 👇
 Idea: @wirksmoving
 
 #workhumor #officehumor #dadlife #gymhumor #switzerland
+
+---
+
+# Karussells (Pascal: «Plane die drei weiteren Karussells auch ein», 29.12.2026)
+Bilder in `karussells/<name>-1…7.jpg`, Facebook-Slideshow `karussells/<name>-facebook.mp4`, Specs `spec/ki.json`, `geld.json`, `ausreden.json` (Design aus tools/carousel2.py).
+
+| Datum | Zeit | Karussell |
+|---|---|---|
+| Sa 30.1.2027 | 13:33 | KI («KI ersetzt nicht das Denken. Sie ersetzt das Tippen.», Ton Navy) |
+| Sa 6.2.2027 | 13:33 | Geld («Was kostet das in Arbeitszeit?», Ton Gold) |
+| So 7.2.2027 | 13:33 | Ausreden-Übersetzer #4 (Ton Salbei) |
