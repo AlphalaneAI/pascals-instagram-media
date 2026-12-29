@@ -8,3 +8,18 @@ Sprüche, wörtlich genommen. 😅 Dreh sie um, dann stimmt es plötzlich.
 Welcher passt am besten zu deinem Alltag? Schreib deinen eigenen in die Kommentare 👇
 
 #alltagshumor #papaleben #bürohumor #gymhumor #schweiz
+
+---
+
+# Englische Version (u2.mp4, 14,7 s, Musik lift, eingeplant So 31.1.2027, 19:33)
+
+Texte exakt wie im Vorbild-Reel von @wirksmoving, Pascal-Wunsch vom 29.12.2026: «Don't love your job, job your love.» / «Don't face your fears, fear your face.» / «Don't work late, be late for work.» / «Don't manage your stress, stress your manager» / «whoa, don't crush your finger». Erstes Bild zeigt den Spruch aus dem Original. Spec `spec/u2_en.json`. Quelle wird in der Caption genannt.
+
+**Caption**
+Sayings, taken literally. 😅 Flip them and suddenly they make sense.
+
+Which one fits your day? Write your own in the comments 👇
+
+Idea: @wirksmoving
+
+#workhumor #officehumor #dadlife #gymhumor #switzerland
