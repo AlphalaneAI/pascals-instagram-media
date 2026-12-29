@@ -1,10 +1,44 @@
 {
  "music": "lift",
  "slides": [
-  {"t": "“Don't love your job, job your love.”", "size": 74, "fig": "nachdenklich", "d": 3.0, "style": "navy"},
-  {"t": "Don't face your fears,", "sub": "fear your face.", "size": 80, "fig": "ueberrascht", "d": 2.8, "style": "ivory"},
-  {"t": "Don't work late,", "sub": "be late for work.", "size": 80, "fig": "joggen", "d": 2.8, "style": "sage"},
-  {"t": "Don't manage your stress,", "sub": "stress your manager", "size": 80, "fig": "zeigt_rechts", "d": 2.8, "style": "gold"},
-  {"t": "whoa, don't crush your finger", "size": 74, "fig": "stopp", "d": 3.0, "style": "navy"}
+  {
+   "t": "“Don't love your job, job your love.”",
+   "size": 74,
+   "fig": "nachdenklich",
+   "d": 3.0,
+   "style": "navy"
+  },
+  {
+   "t": "Don't face your fears,",
+   "sub": "fear your face.",
+   "size": 80,
+   "fig": "ueberrascht",
+   "d": 2.8,
+   "style": "ivory"
+  },
+  {
+   "t": "Don't work late,",
+   "sub": "be late for work.",
+   "size": 80,
+   "fig": "joggen",
+   "d": 2.8,
+   "style": "sage"
+  },
+  {
+   "t": "Don't manage your stress,",
+   "sub": "stress your manager",
+   "size": 80,
+   "fig": "zeigt_rechts",
+   "d": 2.8,
+   "style": "gold"
+  },
+  {
+   "t": "Which one is yours?",
+   "sub": "Write your own in the comments.",
+   "size": 78,
+   "fig": "idee",
+   "d": 3.4,
+   "style": "navy"
+  }
  ]
 }

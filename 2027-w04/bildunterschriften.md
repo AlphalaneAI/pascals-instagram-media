@@ -13,7 +13,7 @@ Welcher passt am besten zu deinem Alltag? Schreib deinen eigenen in die Kommenta
 
 # Englische Version (u2.mp4, 14,7 s, Musik lift, eingeplant So 31.1.2027, 19:33)
 
-Texte exakt wie im Vorbild-Reel von @wirksmoving, Pascal-Wunsch vom 29.12.2026: «Don't love your job, job your love.» / «Don't face your fears, fear your face.» / «Don't work late, be late for work.» / «Don't manage your stress, stress your manager» / «whoa, don't crush your finger». Erstes Bild zeigt den Spruch aus dem Original. Spec `spec/u2_en.json`. Quelle wird in der Caption genannt.
+Texte exakt wie im Vorbild-Reel von @wirksmoving, Pascal-Wunsch vom 29.12.2026: «Don't love your job, job your love.» / «Don't face your fears, fear your face.» / «Don't work late, be late for work.» / «Don't manage your stress, stress your manager» / «whoa, don't crush your finger» (letzte Folie ersetzt am 29.12. auf Pascals Wunsch durch «Which one is yours? Write your own in the comments.», weil die Hammer-Pointe ohne Szene nicht trägt). Erstes Bild zeigt den Spruch aus dem Original. Spec `spec/u2_en.json`. Quelle wird in der Caption genannt.
 
 **Caption**
 Sayings, taken literally. 😅 Flip them and suddenly they make sense.
