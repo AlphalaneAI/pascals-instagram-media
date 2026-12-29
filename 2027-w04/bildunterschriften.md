@@ -31,6 +31,8 @@ Bilder in `karussells/<name>-1…7.jpg`, Facebook-Slideshow `karussells/<name>-f
 
 | Datum | Zeit | Karussell |
 |---|---|---|
-| Sa 30.1.2027 | 13:33 | KI («KI ersetzt nicht das Denken. Sie ersetzt das Tippen.», Ton Navy) |
-| Sa 6.2.2027 | 13:33 | Geld («Was kostet das in Arbeitszeit?», Ton Gold) |
-| So 7.2.2027 | 13:33 | Ausreden-Übersetzer #4 (Ton Salbei) |
+| Sa 30.1.2027 | 13:33 | (Auftrag trig_01SVasj2hnpDqJje6CA34m9c) KI («KI ersetzt nicht das Denken. Sie ersetzt das Tippen.», Ton Navy) |
+| Sa 6.2.2027 | 13:33 | (Auftrag trig_012Xa1sFqbwCUQCX7XZYFJaH) Geld («Was kostet das in Arbeitszeit?», Ton Gold) |
+| So 7.2.2027 | 13:33 | (Auftrag trig_01JV3tCD1hKjJ7yBbRqFn2KV) Ausreden-Übersetzer #4 (Ton Salbei) |
+
+Aufträge der Reels dieser Woche: deutsche Version Mi 27.1. 19:33 `trig_018UvM2Memntk62YhebKxNCi`, englische Version So 31.1. 19:33 `trig_01WcLjVbbbpNZc17KfV9MbC`.
