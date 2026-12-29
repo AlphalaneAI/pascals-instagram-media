@@ -69,6 +69,13 @@ Belegter Fakt (von Pascal bestätigt): Pascal ist geschiedener Papa. Zielgruppe:
 - **Regeln:** Nichts über die Ex-Partnerin, kein Schlechtreden, keine Details zu Konflikten. Keine Kinderfotos, keine Namen und Alter der Kinder ohne Pascals Freigabe im Einzelfall. Kein Rechtsrat (bei Recht/Unterhalt: «Allgemeine Information, im Einzelfall Fachperson fragen»), Finanzen nur als allgemeine Information ohne Renditeversprechen. Ehrlich und warm, keine Opferrolle, kein Dramatisieren.
 - **Rhythmus:** höchstens 1 Beitrag pro Woche aus der Serie, zuerst testen (Skip-Rate und Kommentare), dann ausbauen. Beiträge vor dem Einplanen von Pascal freigeben lassen, weil persönlich.
 
+## Vorbilder von Pascal (laufend ergänzen)
+Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will, dass sich alle Chats das für @pascals.solutions merken (Pascal, 29.12.2026). Jede Wochenplanung und jede Ideenrunde liest diesen Abschnitt und nimmt Ideen daraus auf: Format, Hook, Aufbau übernehmen, nicht abschreiben, eigene Texte und eigene Bilder.
+- **Ablage:** Beispielvideos als Datei in den Drive-Ordner «Vorbilder für @pascals.solutions» (https://drive.google.com/drive/folders/1NyUw_xZXYlH50rhVX1ZT_W4K2S_8lxLf). Dort darf jeder Chat lesen und Notizen ablegen.
+- **Facebook- und Instagram-Links** kann ich nicht öffnen (Scraper und Umgebungsnetz sperren die Seiten). Bei einem neuen Link deshalb Pascal um 1–2 Sätze bitten («Was gefällt dir daran?») oder um die Videodatei im Drive-Ordner. Mit Datei: Einzelbilder ansehen und Sprache per Transkription auswerten.
+- **Einträge** (neueste oben, mit Datum, Link, was Pascal gefällt, Ableitung):
+  - 29.12.2026: https://www.facebook.com/share/r/1FX9oiJdXC/?mibextid=wwXIfr (Facebook-Reel). Pascal: «solche Videos fände ich auch cool.» Inhalt konnte nicht geöffnet werden. Offen: Was zeigt das Video? Pascal beschreibt es kurz oder legt die Datei im Vorbilder-Ordner ab.
+
 ## Ziele
 10k Follower Ende 2026 unrealistisch (Start 2'244 am 25.11.2026). 100k Ende 2027 ambitioniert.
 
