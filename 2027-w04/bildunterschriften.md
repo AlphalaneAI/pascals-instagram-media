@@ -1,6 +1,6 @@
-# Entwurf: Reel «Sprüche, wörtlich genommen» (noch NICHT eingeplant, wartet auf Pascals Freigabe)
+# Entwurf: Reel «Sprüche, wörtlich genommen» (eingeplant Mi 27.1.2027, 19:33)
 
-Datei: `u1.mp4` (20,6 s, Erklärfigur, Stile abwechselnd, Musik lofi), Spec `spec/u1.json`. Vorbild: Umkehr-Spruch-Reel von @wirksmoving (siehe PLAN.md, «Vorbilder von Pascal»). Vorschlag Slot: Mi 27.1., 19:33, mit Facebook-Schritt.
+Datei: `u1.mp4` (ohne Titelfolie, Erklärfigur, Stile abwechselnd, Musik lift, von Pascal am 29.12. freigegeben), Spec `spec/u1.json`. Vorbild: Umkehr-Spruch-Reel von @wirksmoving (siehe PLAN.md, «Vorbilder von Pascal»). Vorschlag Slot: Mi 27.1., 19:33, mit Facebook-Schritt.
 
 **Caption**
 Sprüche, wörtlich genommen. 😅 Dreh sie um, dann stimmt es plötzlich.
