@@ -151,5 +151,5 @@ Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will,
 
 - **Hashtag (Pascal, 10.12.)**: nie #finanzberatung, stattdessen #finanzbildung (Pascal ist kein Finanzberater).
 
-## Foto-Kurzreels (Pascal, 30.12.2026)
-Pascal wünscht ein paar Foto-Beiträge als kürzestes Reel (4 s, Foto mit langsamem Zoom, kurzer Text, leise Musik) für mehr Reichweite, für @pascals.solutions und @krafttagebuch. Dateien in `foto-reels/`. Geplant (zusätzlich zum Rhythmus, mittags): Do 31.12. 17:03 f1, Di 5.1. 12:03 f2, Do 7.1. 12:03 f3.
+## Meme-Kurzreels im Stil «ZOOM IN» (Pascal, 30.12.2026)
+Pascal wünscht ein paar Beiträge im Stil des «ZOOM IN»-Bildes (einfarbiger Hintergrund, Pascal freigestellt, riesige Kurz-Headline, winziger Gag-Text) als kürzestes Reel für Reichweite. **Kein Zoom, Standbild ruhig, 3 s, leise Musik.** Bauvorlage `tools/meme_reel.js`, Dateien in `foto-reels/`. Zusätzlich zum Rhythmus: Do 31.12. 17:03 f1 «Neues Jahr 2027», Di 5.1. 12:03 f2 «Papa-Modus AN», Do 7.1. 12:03 f3 «Kurzer Blick aufs Budget». Jedes Mal andere Farbe.
