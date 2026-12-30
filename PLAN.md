@@ -153,3 +153,6 @@ Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will,
 
 ## Meme-Kurzreels im Stil «ZOOM IN» (Pascal, 30.12.2026)
 Einfarbiger Hintergrund, Pascal freigestellt, riesige Headline, winziger Gag-Text; **kein Zoom, 3 s, leise Musik**. Bauvorlage `tools/meme_reel.js`, Dateien `foto-reels/f1..f8.mp4`. Zusätzlich zum Rhythmus, **mindestens 5–6 Tage Abstand** (Pascal), jeweils 12:03 (IG + FB): Do 31.12. f1 «2027», Di 5.1. f2 «Papa-Modus AN», Mo 11.1. f4 «Montag. Wieder», So 17.1. f8 «Sofa», Sa 23.1. f6 «Später», Fr 29.1. f5 «Freitag», Do 4.2. f7 «Dein Konto spricht», Mi 10.2. f3 «Budget». Jedes Mal andere Farbe.
+
+## Text-Reels (Pascal, 30.12.2026)
+Stil «Leute fragen … Bro, ich bin über 30», Text auf eigenem Clip (Gym-/Lifestyle-Clips von Pascal), Standbild-Länge = Clip-Länge, leise Musik. Bauvorlage `tools/text_reel.py`, Dateien `text-reels/`. Zusätzlich zum Rhythmus, 15:03 (IG + FB): 30.12. v1, 2.1. v6, 6.1. w11 (Waschmaschine), 9.1. v5, 12.1. w2, 15.1. v2, 18.1. w5, 21.1. v3, 24.1. w9, 27.1. w6, 30.1. v4, 2.2. w4, 5.2. w8, 8.2. v7, 11.2. w7, 14.2. w10, 17.2. w1, 20.2. w12, 23.2. w13.
