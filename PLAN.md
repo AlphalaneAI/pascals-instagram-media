@@ -150,3 +150,6 @@ Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will,
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
 - **Hashtag (Pascal, 10.12.)**: nie #finanzberatung, stattdessen #finanzbildung (Pascal ist kein Finanzberater).
+
+## Foto-Kurzreels (Pascal, 30.12.2026)
+Pascal wünscht ein paar Foto-Beiträge als kürzestes Reel (4 s, Foto mit langsamem Zoom, kurzer Text, leise Musik) für mehr Reichweite, für @pascals.solutions und @krafttagebuch. Dateien in `foto-reels/`. Geplant (zusätzlich zum Rhythmus, mittags): Do 31.12. 17:03 f1, Di 5.1. 12:03 f2, Do 7.1. 12:03 f3.
