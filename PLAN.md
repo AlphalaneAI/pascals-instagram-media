@@ -146,6 +146,7 @@ Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will,
 - 27.12. 20:05: Story «Sonntag» IG Media 17986863021067445
 - 28.12. 19:33: Reel l7 «Montag-Gang» IG Media 18385912813240289 + Facebook 247693705095520_122343530708224192 (ohne Timeout)
 - 28.12. 20:05: Story «Montag» IG Media 17996652339086320
+- 30.12. 16:03: Text-Reel v1 «Hobbys» IG Media 17872851666679333 + Facebook 247693705095520_122343878534224192
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
