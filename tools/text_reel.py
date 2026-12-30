@@ -27,6 +27,9 @@ R={
  'w8':dict(src=N+'pascal-brustpresse.mp4',ss=18,t=8,y=430,size=56,music='lift',text='„Was machst du mit deinem Geld?“\n\nBro, ich investiere, spare und schaue anschliessend trotzdem jeden Tag auf mein Bankkonto.'),
  'w9':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=31,t=8,y=430,size=56,music='lift',text='„Was motiviert dich, jeden Tag ins Gym zu gehen?“\n\nBro, ich habe keine Ahnung, was ich sonst mit meinem Leben anfangen soll. Also trainiere ich.'),
  'w10':dict(src=N+'pascal-butterfly.mp4',ss=20,t=8,y=430,size=56,music='lift',text='„Was bedeutet Luxus für dich?“\n\nBro, eine volle Tankfüllung, acht Stunden Schlaf, keine unbeantworteten Nachrichten und ein Kühlschrank voller Magerquark.'),
+ 'w11':dict(src='assets/clips/waschmaschine.mp4',ss=0,t=5.7,y=430,size=56,music='lift',text='„Wann hast du eigentlich dein Leben im Griff?“\n\nBro, ich habe gestern eine Waschmaschine gestartet, ohne vorher YouTube zu konsultieren.'),
+ 'w12':dict(src=A+'pascal-boot.mp4',ss=0,t=9.4,y=880,size=54,pp=1,music='calm',text='„Warum antwortest du manchmal erst nach drei Tagen?“\n\nBro, ich habe die Nachricht gelesen, innerlich beantwortet und dachte, damit wäre die Sache erledigt.'),
+ 'w13':dict(src=A+'pascal-meer.mp4',ss=0,t=9.2,y=880,size=54,pp=1,music='calm',text='„Warum freust du dich so auf die Ferien?“\n\nBro, ich möchte einfach mal an einem anderen Ort sitzen und mir dort keine Gedanken über meine Probleme machen.'),
 }
 W,H=1080,1920
 f=lambda s: ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Black.otf',s)
@@ -47,7 +50,7 @@ for i in sys.argv[1:]:
         y+=int(c['size']*1.22)
     im.save(f'text-reels/{i}.png')
     subprocess.run(['python3','tools/music.py',f'text-reels/{i}.wav',str(c['t']),c['music']],check=True,stdout=subprocess.DEVNULL)
-    subprocess.run(['ffmpeg','-v','error','-y','-ss',str(c['ss']),'-t',str(c['t']),'-i',c['src'],'-i',f'text-reels/{i}.png','-i',f'text-reels/{i}.wav',
-      '-filter_complex','[0:v]scale=%d:%d:force_original_aspect_ratio=increase,crop=1080:1920,fps=30[b]'%(int(1080*c.get('zoom',1)),int(1920*c.get('zoom',1)))+';[b][1:v]overlay=0:0,format=yuv420p[v];[2:a]volume=0.35,afade=t=out:st=%s:d=0.8[a]'%(c['t']-0.8),
+    subprocess.run(['ffmpeg','-v','error','-y','-ss',str(c['ss']),'-t',str(c['t']/2 if c.get('pp') else c['t']),'-i',c['src'],'-i',f'text-reels/{i}.png','-i',f'text-reels/{i}.wav',
+      '-filter_complex',('[0:v]split[f][r];[r]reverse[rv];[f][rv]concat=n=2:v=1[l];[l]' if c.get('pp') else '[0:v]')+'scale=%d:%d:force_original_aspect_ratio=increase,crop=1080:1920,fps=30[b]'%(int(1080*c.get('zoom',1)),int(1920*c.get('zoom',1)))+';[b][1:v]overlay=0:0,format=yuv420p[v];[2:a]volume=0.35,afade=t=out:st=%s:d=0.8[a]'%(c['t']-0.8),
       '-map','[v]','-map','[a]','-c:v','libx264','-crf','19','-c:a','aac','-shortest',f'text-reels/{i}.mp4'],check=True)
     import os; os.remove(f'text-reels/{i}.wav'); print(i)
