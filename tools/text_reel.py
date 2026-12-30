@@ -28,8 +28,8 @@ R={
  'w9':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=31,t=8,y=430,size=56,music='lift',text='„Was motiviert dich, jeden Tag ins Gym zu gehen?“\n\nBro, ich habe keine Ahnung, was ich sonst mit meinem Leben anfangen soll. Also trainiere ich.'),
  'w10':dict(src=N+'pascal-butterfly.mp4',ss=20,t=8,y=430,size=56,music='lift',text='„Was bedeutet Luxus für dich?“\n\nBro, eine volle Tankfüllung, acht Stunden Schlaf, keine unbeantworteten Nachrichten und ein Kühlschrank voller Magerquark.'),
  'w11':dict(src='assets/clips/waschmaschine.mp4',ss=0,t=5.7,y=430,size=56,music='lift',text='„Wann hast du eigentlich dein Leben im Griff?“\n\nBro, ich habe gestern eine Waschmaschine gestartet, ohne vorher YouTube zu konsultieren.'),
- 'w12':dict(src=A+'pascal-boot.mp4',ss=0,t=9.4,y=880,size=54,pp=1,music='calm',text='„Warum antwortest du manchmal erst nach drei Tagen?“\n\nBro, ich habe die Nachricht gelesen, innerlich beantwortet und dachte, damit wäre die Sache erledigt.'),
- 'w13':dict(src=A+'pascal-meer.mp4',ss=0,t=9.2,y=880,size=54,pp=1,music='calm',text='„Warum freust du dich so auf die Ferien?“\n\nBro, ich möchte einfach mal an einem anderen Ort sitzen und mir dort keine Gedanken über meine Probleme machen.'),
+ 'w12':dict(src=A+'pascal-boot.mp4',ss=0,t=4.7,y=830,size=54,music='calm',text='„Warum antwortest du manchmal erst nach drei Tagen?“\n\nBro, ich habe die Nachricht gelesen, innerlich beantwortet und dachte, damit wäre die Sache erledigt.'),
+ 'w13':dict(src=A+'pascal-meer.mp4',ss=0,t=4.6,y=830,size=54,music='calm',text='„Warum freust du dich so auf die Ferien?“\n\nBro, ich möchte einfach mal an einem anderen Ort sitzen und mir dort keine Gedanken über meine Probleme machen.'),
 }
 W,H=1080,1920
 f=lambda s: ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Black.otf',s)
