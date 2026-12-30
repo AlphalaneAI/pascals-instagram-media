@@ -3,6 +3,7 @@ import sys, subprocess
 from PIL import Image, ImageDraw, ImageFont
 A='/home/user/krafttagebuch/kunden/marketing/social/assets/'
 N=A+'pascal-noah/'
+L=A+'lifestyle/'
 R={
  'v1':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=8,t=8,y=430,size=56,music='lift',
   text='Leute fragen: „Was sind deine Hobbys?“\n\nBro, ich bin über 30.\n\nKaffee, Gym, meinen 2 Freunden Reels schicken und mich über abgesagte Treffen freuen.'),
@@ -20,10 +21,10 @@ R={
   text='Freunde: „Wann hast du Zeit?“\n\nIch: „Nach dem Training.“\n\nNach dem Training: „Morgen?“'),
  'w1':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=0,t=8,y=430,size=56,music='lift',text='Leute fragen: „Was sind deine Ziele für dieses Jahr?“\n\nBro, ich will gut schlafen, meine Rechnungen bezahlen, Muskeln aufbauen und meine Ruhe haben.'),
  'w2':dict(src=N+'pascal-brustpresse.mp4',ss=0,t=8,y=430,size=56,music='lift',text='„Warum gehst du eigentlich so selten feiern?“\n\nBro, ich bin über 30. Ich brauche drei Tage Regeneration nach einem Abend, an dem ich um 23:00 Uhr zu Hause war.'),
- 'w4':dict(src=N+'pascal-butterfly.mp4',ss=0,t=8,y=430,size=56,music='lift',text='„Warum meldest du dich so selten bei deinen Freunden?“\n\nBro, wir schicken uns seit 2019 dieselben drei Memes. Die Freundschaft ist stabil.'),
+ 'w4':dict(src=L+'pascal-bahnhof-sonnenbrille.mov',ss=0,t=7.3,y=980,size=56,music='calm',text='„Warum meldest du dich so selten bei deinen Freunden?“\n\nBro, wir schicken uns seit 2019 dieselben drei Memes. Die Freundschaft ist stabil.'),
  'w5':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=15,t=8,y=430,size=56,music='lift',text='„Warum trainierst du eigentlich so konsequent?“\n\nBro, meine Persönlichkeit ist noch im Aufbau. Wenigstens die Brust kann ich trainieren.'),
  'w6':dict(src=N+'pascal-brustpresse.mp4',ss=10,t=8,y=430,size=56,music='lift',text='„Was machst du am Samstagabend?“\n\nBro, Mealprep, Gym, Dusche und um 21:30 Uhr so tun, als hätte ich mein Leben im Griff.'),
- 'w7':dict(src=N+'pascal-butterfly.mp4',ss=12,t=8,y=430,size=56,music='lift',text='„Wann fühlst du dich endlich erwachsen?“\n\nBro, ich freue mich mittlerweile über einen abgesagten Termin und einen guten Rabatt auf Waschmittel.'),
+ 'w7':dict(src=L+'pascal-buero-laptop-erzaehlt.mov',ss=4,t=8,y=1000,size=56,music='calm',text='„Wann fühlst du dich endlich erwachsen?“\n\nBro, ich freue mich mittlerweile über einen abgesagten Termin und einen guten Rabatt auf Waschmittel.'),
  'w8':dict(src=N+'pascal-brustpresse.mp4',ss=18,t=8,y=430,size=56,music='lift',text='„Was machst du mit deinem Geld?“\n\nBro, ich investiere, spare und schaue anschliessend trotzdem jeden Tag auf mein Bankkonto.'),
  'w9':dict(src=N+'pascal-kurzhantel-bank.mp4',ss=31,t=8,y=430,size=56,music='lift',text='„Was motiviert dich, jeden Tag ins Gym zu gehen?“\n\nBro, ich habe keine Ahnung, was ich sonst mit meinem Leben anfangen soll. Also trainiere ich.'),
  'w10':dict(src=N+'pascal-butterfly.mp4',ss=20,t=8,y=430,size=56,music='lift',text='„Was bedeutet Luxus für dich?“\n\nBro, eine volle Tankfüllung, acht Stunden Schlaf, keine unbeantworteten Nachrichten und ein Kühlschrank voller Magerquark.'),
