@@ -153,6 +153,7 @@ Pascal schickt immer wieder Beispiele für Inhalte, die er gut findet, und will,
 - 31.12. 17:03: Meme-Reel f1 «2027» (Trial) IG Media 18188635633435848 + Facebook 247693705095520_122344137482224192
 - 1.1. 19:33: Reel l4 «Kein Wecker. Kein Postfach.» IG Media 18079439228488071 + Facebook 247693705095520_122344349180224192
 - 2.1. 13:33: Karussell «5 Vorsätze, die wirklich halten» IG Media 18131325883717012 + Facebook 247693705095520_122344462832224192
+- 2.1. 14:05: Story «Samstag» IG Media 18155103832579595
 
 - **Karussells: echte Fotos (Pascal, 10.12.)**: Für Karussells/Split-Screens nur echte Fotos und Video-Frames nehmen. Die polierten KI-Bilder (Drive «Lifestyle-Videos», p01–p48) nur für einzelne Posts.
 
