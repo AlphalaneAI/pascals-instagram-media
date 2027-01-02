@@ -1,0 +1,12 @@
+{
+ "cover": {"photo": "assets/fotos/kueste-selfie.jpg", "yb": 0.1, "kicker": "Stimmt eigentlich:", "title": "5 Wahrheiten über Geld und Alltag, die keiner laut sagt.", "y": 900},
+ "items": [
+  {"t": "Du bist nicht schlecht in Geld. Es hat dir nur nie jemand gezeigt.", "s": "In der Schule gab es dafür kein Fach."},
+  {"t": "Ein vergessenes Abo kostet auch dann, wenn du es vergisst.", "s": "Einmal im Jahr alle Abos durchgehen. 10 Minuten reichen."},
+  {"t": "Perfekt starten gibt es nicht.", "s": "Klein anfangen schlägt ewig planen."},
+  {"t": "Training ohne Aufschreiben ist Raten.", "s": "Beim Geld ist es genauso: Wer nachschaut, weiss mehr."},
+  {"t": "Wer immer beschäftigt ist, hat oft nur keine Pause eingeplant.", "s": "20 Minuten, nur für dich. Fix im Kalender."}
+ ],
+ "end": {"photo": "assets/fotos/see-sonnenuntergang.jpg", "title": "Welche stimmt bei dir am meisten?", "sub": "Schreib mir die Nummer in die Kommentare ↓", "cta": "Und schick das jemandem, der es gerade braucht."},
+ "tone": "navy"
+}

@@ -1,0 +1,9 @@
+{
+ "music": "calm",
+ "slides": [
+  {"style": "photo", "bg": "assets/fotos/see-sonnenuntergang.jpg", "t": "Sonntagabend. Und du denkst schon an Montag.", "size": 80, "d": 3.4},
+  {"style": "photo", "bg": "assets/fotos/office.jpg", "t": "Eine Frage hilft: Was macht meine Woche 10 % leichter?", "size": 72, "d": 3.8},
+  {"style": "photo", "bg": "assets/fotos/anzug-gehend.jpg", "t": "Ein Termin weniger. Ein Spaziergang mehr.", "size": 78, "d": 3.2},
+  {"style": "photo", "bg": "assets/fotos/kueste-selfie.jpg", "t": "Was ist deine Antwort?", "size": 88, "d": 3.0}
+ ]
+}

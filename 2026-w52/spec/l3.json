@@ -1,0 +1,26 @@
+{
+ "music": "tech",
+ "segments": [
+  {
+   "clip": "IMG_1767.mov",
+   "ss": 0.2,
+   "d": 3.6,
+   "t": "Wenn dein Kalender sagt:\nMeeting Nummer 7.",
+   "hl": [
+    "Meeting Nummer 7."
+   ]
+  },
+  {
+   "clip": "3b3e.mov",
+   "ss": 0.3,
+   "d": 2.4,
+   "t": "Kaffee rettet den Tag."
+  },
+  {
+   "clip": "B84A.mov",
+   "ss": 1.0,
+   "d": 3.0,
+   "t": "Dein Meeting-Rekord an einem Tag? ↓"
+  }
+ ]
+}

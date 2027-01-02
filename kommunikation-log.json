@@ -1,0 +1,53 @@
+[
+ {
+  "datum": "2026-12-27",
+  "typ": "dm",
+  "conversation_id": "aWdfZAG06MzQwMjgyMzY2ODQxNzEwMzAxMjQ0MjU5Mjc0MDYyMzYxOTEzMzQy",
+  "message_id": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDAxNTM4MjUwODYyOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI3NDA2MjM2MTkxMzM0MjozMzE3NDM4NTg4ODg1NTIyNzc4MjYzMzk4Nzk2NzU0OTQ0MAZDZD",
+  "aktion": "ignoriert",
+  "grund": "Konversation laeuft bereits persoenlich, Pascal hat selbst geantwortet. Keine Auto-Antwort."
+ },
+ {
+  "datum": "2026-12-28",
+  "typ": "kommentar",
+  "comment_id": "18210804736373612",
+  "aktion": "ignoriert",
+  "grund": "nur Emoji"
+ },
+ {
+  "id": "18139528879809161",
+  "datum": "2026-12-30",
+  "aktion": "ignoriert",
+  "notiz": "Emoji"
+ },
+ {
+  "id": "18008743710031934",
+  "datum": "2026-12-30",
+  "aktion": "ignoriert",
+  "notiz": "Pascal hat selbst geantwortet"
+ },
+ {
+  "id": "18125978765050206",
+  "datum": "2026-12-30",
+  "aktion": "ignoriert",
+  "notiz": "Zustimmung"
+ },
+ {
+  "id": "18012203270990950",
+  "datum": "2026-12-30",
+  "aktion": "ignoriert",
+  "notiz": "Zustimmung"
+ },
+ {
+  "id": "17877120624647404",
+  "datum": "2026-12-31",
+  "aktion": "reply",
+  "text": "Genau so sehe ich das auch! 😂💪 Danke dir!"
+ },
+ {
+  "id": "17923419366470332",
+  "datum": "2027-01-01",
+  "aktion": "ignoriert",
+  "notiz": "Zustimmung von Noah, Pascal antwortet selbst"
+ }
+]

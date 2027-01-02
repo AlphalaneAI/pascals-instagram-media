@@ -1,0 +1,35 @@
+{
+ "music": "calm",
+ "segments": [
+  {
+   "clip": "IMG_6864.mov",
+   "ss": 6,
+   "d": 2.6,
+   "t": "Wann warst du zuletzt so entspannt?"
+  },
+  {
+   "clip": "IMG_6868.mov",
+   "ss": 2,
+   "d": 2.3,
+   "t": "Kein Wecker.",
+   "hl": [
+    "Kein Wecker."
+   ]
+  },
+  {
+   "clip": "IMG_6875.mov",
+   "ss": 2,
+   "d": 2.3,
+   "t": "Kein Postfach.",
+   "hl": [
+    "Kein Postfach."
+   ]
+  },
+  {
+   "clip": "IMG_6876.mov",
+   "ss": 3,
+   "d": 2.6,
+   "t": "Nur Meer und Zeit. Folg mir für mehr davon."
+  }
+ ]
+}

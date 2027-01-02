@@ -1,0 +1,32 @@
+{
+ "music": "lift",
+ "segments": [
+  {
+   "clip": "IMG_0130.mov",
+   "ss": 0.2,
+   "d": 2.2,
+   "t": "Morgen-Check:"
+  },
+  {
+   "clip": "IMG_0131.mov",
+   "ss": 0.5,
+   "d": 2.6,
+   "t": "Smoothie statt Snooze.",
+   "hl": [
+    "Smoothie"
+   ]
+  },
+  {
+   "clip": "IMG_2637.mov",
+   "ss": 0,
+   "d": 1.9,
+   "t": "Sonne tanken."
+  },
+  {
+   "clip": "5FE0.mov",
+   "ss": 1.5,
+   "d": 2.4,
+   "t": "Wie startest du in den Tag?"
+  }
+ ]
+}

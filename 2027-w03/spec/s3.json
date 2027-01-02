@@ -1,0 +1,36 @@
+{
+ "label": "Papa, aber getrennt",
+ "music": "calm",
+ "slides": [
+  {
+   "t": "Betreuungswochenende planen.",
+   "size": 80,
+   "fig": "papa_kind",
+   "d": 3.4
+  },
+  {
+   "t": "1. Eine Sache vorher festlegen.",
+   "sub": "Nicht den ganzen Tag. Nur den Anker.",
+   "size": 74,
+   "fig": "zeigt_links"
+  },
+  {
+   "t": "2. Den Rest offen lassen.",
+   "sub": "Kinder brauchen Zeit, kein Programm.",
+   "size": 74,
+   "fig": "winter_kaffee"
+  },
+  {
+   "t": "3. Kurz vorkochen.",
+   "sub": "Dann bleibt mehr Zeit zum Dasein.",
+   "size": 74,
+   "fig": "idee"
+  },
+  {
+   "t": "Was ist dein Anker am Wochenende?",
+   "size": 74,
+   "fig": "winkt",
+   "d": 3.6
+  }
+ ]
+}

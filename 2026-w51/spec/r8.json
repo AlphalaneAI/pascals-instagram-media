@@ -1,0 +1,48 @@
+{
+ "label": "Festtage & Training",
+ "style": "sage",
+ "music": "lift",
+ "slides": [
+  {
+   "t": "20 Minuten reichen auch in vollen Wochen.",
+   "sub": "Ein Ganzkörper-Plan für Zuhause.",
+   "hl": [
+    "20 Minuten"
+   ],
+   "size": 80,
+   "fig": "hantel",
+   "d": 3.2
+  },
+  {
+   "t": "4 Übungen, 3 Runden.",
+   "sub": "Kniebeugen, Liegestütze, Rudern mit Rucksack, Unterarmstütz.",
+   "size": 78,
+   "fig": "joggen"
+  },
+  {
+   "t": "Pro Übung 40 Sekunden, dann 20 Sekunden Pause.",
+   "sub": "Das Tempo bestimmst du.",
+   "size": 72,
+   "fig": "zeigt_rechts"
+  },
+  {
+   "t": "Drei Mal pro Woche reicht für den Anfang.",
+   "sub": "Plan es wie einen Termin ein.",
+   "size": 76,
+   "fig": "nachdenklich"
+  },
+  {
+   "t": "Bei Beschwerden zuerst abklären lassen.",
+   "sub": "Dein Körper hat Vorrang vor dem Plan.",
+   "size": 76,
+   "fig": "stopp"
+  },
+  {
+   "t": "Wann trainierst du diese Woche? ↓",
+   "sub": "Folg mir für mehr Gesundheit & Alltag.",
+   "size": 74,
+   "fig": "winkt",
+   "d": 3.5
+  }
+ ]
+}

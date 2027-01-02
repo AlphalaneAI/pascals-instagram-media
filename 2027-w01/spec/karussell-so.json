@@ -1,0 +1,12 @@
+{
+ "cover": {"photo": "assets/fotos/felsen-schritt.jpg", "yb": 0.45, "kicker": "Stimmt eigentlich, Teil 2:", "title": "5 Wahrheiten für den Januar.", "y": 900},
+ "items": [
+  {"t": "Der Januar ist teuer, weil der Dezember es war.", "s": "Ein Blick in die Abrechnung hilft mehr als schlechtes Gewissen."},
+  {"t": "Neu anfangen ist leichter, wenn es klein anfängt.", "s": "Eine Gewohnheit pro Monat schlägt zehn auf einmal."},
+  {"t": "Motivation kommt nach dem Anfangen, nicht davor.", "s": "10 Minuten reichen, um den Schalter umzulegen."},
+  {"t": "Aufschreiben macht aus Gefühlen Zahlen.", "s": "Training, Ausgaben, Schlaf: Was du notierst, kannst du verbessern."},
+  {"t": "Du musst nicht im Januar alles lösen.", "s": "Ein Schritt pro Woche ist genug."}
+ ],
+ "end": {"photo": "assets/fotos/kueste-selfie.jpg", "title": "Welche stimmt bei dir am meisten?", "sub": "Schreib mir die Nummer in die Kommentare ↓", "cta": "Und schick das jemandem, der es gerade braucht."},
+ "tone": "sage"
+}

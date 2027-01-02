@@ -1,0 +1,37 @@
+{
+ "cover": {
+  "photo": "assets/fotos/see-sonnenuntergang.jpg",
+  "yb": 0.05,
+  "kicker": "KI im Alltag:",
+  "title": "4 Prompts, die dir Zeit sparen.",
+  "y": 940
+ },
+ "items": [
+  {
+   "t": "Wochenplan",
+   "s": "«Plane meine Woche. Ich habe 3 Termine und will 3× trainieren.»"
+  },
+  {
+   "t": "Essensplan",
+   "s": "«Mach mir einen Essensplan für 5 Tage mit viel Eiweiss und eine Einkaufsliste.»"
+  },
+  {
+   "t": "Mails",
+   "s": "«Formuliere diese Mail freundlich und kurz: …» Gib nie Passwörter, Kontodaten oder Kundennamen ein."
+  },
+  {
+   "t": "Zusammenfassen",
+   "s": "«Fasse diesen Text in 5 Sätzen zusammen: …» Prüf das Ergebnis immer selbst."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/anzug-gehend.jpg",
+  "fx": 0.5,
+  "fy": 0.4,
+  "zoom": 0.75,
+  "title": "Welchen Prompt probierst du zuerst?",
+  "sub": "Schreib mir die Nummer in die Kommentare ↓",
+  "cta": "Und speichere dir das für den nächsten Montag."
+ },
+ "tone": "gold"
+}

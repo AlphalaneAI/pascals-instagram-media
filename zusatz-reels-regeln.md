@@ -1,0 +1,6 @@
+# Regeln für Zusatz-Reels (Meme- und Text-Reels), Pascal 30.12.2026
+Pascal hat Zusatz-Reels freigegeben (Dauerfreigabe, ohne Rückfrage posten). Daten pro Reel: `zusatz-reels.json` (Eintrag = ID aus dem Auftrag).
+1. Instagram (@pascals.solutions, Account 17841401538250862): `instagram_create_video_post` mit `account`, `video_url`, `caption` (exakt wie im Eintrag) und **`trial_params: {"graduation_strategy": "SS_PERFORMANCE"}`** (Trial Reel: nur Nicht-Follower sehen es zuerst, Instagram gibt es bei guter Leistung automatisch an Follower weiter). `share_to_feed` nicht setzen. Bei «timed out» denselben Aufruf identisch erneut senden (max. ca. 5 Versuche, «identical request already completed» = fertig). Lehnt Instagram das Trial Reel ab (Fehler zu trial/Eignung/Limit): NICHT als normales Reel posten, sondern Pascal per PushNotification melden.
+2. Facebook (Seite 247693705095520): `facebook_organic_create_reel`, gleiche `video_url`, `description` = Caption. Facebook kennt keine Trial Reels. Bei Fehler nicht wiederholen, nur melden.
+3. In `PLAN.md` unter «Technik Veröffentlichung» eine Zeile ergänzen (Datum, ID, «Trial», IG-Media-ID, FB-ID) und auf Branch claude/clever-hopper-ecg49y pushen.
+4. Pascal nur bei Fehlern per PushNotification melden.

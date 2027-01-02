@@ -1,0 +1,39 @@
+{
+ "label": "Papa-Leben",
+ "style": "gold",
+ "music": "calm",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/kueste-selfie.jpg",
+   "t": "3 Fragen, bevor du Weihnachtsgeschenke kaufst.",
+   "sub": "Damit der Januar entspannt bleibt.",
+   "hl": [
+    "Weihnachtsgeschenke"
+   ],
+   "size": 78,
+   "d": 3.2
+  },
+  {
+   "t": "1. Wie viel darf es insgesamt kosten?",
+   "sub": "Leg eine Zahl fest, bevor du losgehst.",
+   "size": 76
+  },
+  {
+   "t": "2. Was bedeutet der Person wirklich etwas?",
+   "sub": "Zeit und Aufmerksamkeit schlagen oft den dritten Pulli.",
+   "size": 72
+  },
+  {
+   "t": "3. Was zahle ich sofort, nicht auf Rechnung?",
+   "sub": "Wer im Januar Raten abstottert, hat das Geschenk teuer bezahlt.",
+   "size": 72
+  },
+  {
+   "t": "Was kostet dich Weihnachten insgesamt? ↓",
+   "sub": "Schreib es dir einmal auf. Ohne Urteil.",
+   "size": 72,
+   "d": 3.5
+  }
+ ]
+}

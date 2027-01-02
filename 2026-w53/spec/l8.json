@@ -1,0 +1,10 @@
+{
+ "music": "calm",
+ "slides": [
+  {"style": "photo", "bg": "assets/fotos/see-sonnenuntergang.jpg", "t": "Dein Wort für 2027?", "size": 96, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/felsen-schritt.jpg", "t": "Fokus.", "size": 120, "d": 2.2},
+  {"style": "photo", "bg": "assets/fotos/wald.jpg", "t": "Ruhe.", "size": 120, "d": 2.2},
+  {"style": "photo", "bg": "assets/fotos/kueste-selfie.jpg", "t": "Mut.", "size": 120, "d": 2.2},
+  {"style": "photo", "bg": "assets/fotos/anzug-gehend.jpg", "t": "Oder ein ganz anderes? Schreib es mir.", "size": 80, "d": 3.2}
+ ]
+}

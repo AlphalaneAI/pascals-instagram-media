@@ -1,0 +1,48 @@
+{
+ "label": "KI im Alltag",
+ "style": "navy",
+ "music": "lofi",
+ "slides": [
+  {
+   "t": "Du hast eine App-Idee? So startest du.",
+   "sub": "Auch ohne Programmieren.",
+   "hl": [
+    "App-Idee?"
+   ],
+   "size": 80,
+   "fig": "laptop",
+   "d": 3.2
+  },
+  {
+   "t": "1. Beschreib das Problem.",
+   "sub": "In einem Satz: Wer hat welches Problem? Wenn du es nicht kurz sagen kannst, ist es noch zu unklar.",
+   "size": 72,
+   "fig": "nachdenklich"
+  },
+  {
+   "t": "2. Bau die kleinste Version.",
+   "sub": "Ein Bildschirm, eine Funktion. Die KI hilft dir beim Tippen, das Denken bleibt bei dir.",
+   "size": 72,
+   "fig": "idee"
+  },
+  {
+   "t": "3. Zeig es 3 Menschen.",
+   "sub": "Nicht fragen «Gefällt es dir?», sondern zuschauen, wo sie hängenbleiben.",
+   "size": 72,
+   "fig": "smartphone"
+  },
+  {
+   "t": "Und dann?",
+   "sub": "Verbessern, was hakt. Ein kleiner Schritt pro Abend reicht.",
+   "size": 92,
+   "fig": "winkt"
+  },
+  {
+   "t": "Was würdest du bauen? ↓",
+   "sub": "Folg mir für mehr KI im Alltag.",
+   "size": 76,
+   "fig": "zeigt_rechts",
+   "d": 3.5
+  }
+ ]
+}

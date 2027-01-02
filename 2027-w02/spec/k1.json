@@ -1,0 +1,40 @@
+{
+ "label": "Geld-Basics",
+ "music": "lofi",
+ "slides": [
+  {
+   "t": "3 Zahlen, die du kennen solltest.",
+   "hl": [
+    "3 Zahlen"
+   ],
+   "size": 80,
+   "fig": "zeigt_rechts",
+   "d": 3.2
+  },
+  {
+   "t": "1. Dein Nettoeinkommen.",
+   "sub": "Was wirklich auf dem Konto landet.",
+   "size": 76,
+   "fig": "blazer_dokument"
+  },
+  {
+   "t": "2. Deine Fixkosten.",
+   "sub": "Miete, Versicherungen, Abos: was jeden Monat abgeht.",
+   "size": 76,
+   "fig": "smartphone"
+  },
+  {
+   "t": "3. Dein Sparbetrag.",
+   "sub": "Was am Monatsende übrig bleibt, auch wenn es wenig ist.",
+   "size": 74,
+   "fig": "sparschwein"
+  },
+  {
+   "t": "Kennst du alle drei?",
+   "sub": "Schreib mir, welche dir am schwersten fällt.",
+   "size": 76,
+   "fig": "idee",
+   "d": 3.4
+  }
+ ]
+}

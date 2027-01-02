@@ -1,0 +1,26 @@
+[
+ {
+  "name": "story-di",
+  "label": "Frage der Woche",
+  "t": "Welche Geldfrage traust du dich nicht zu stellen?",
+  "sub": "Schreib sie mir per Nachricht. Ich beantworte die häufigsten.",
+  "tone": "ivory",
+  "fig": "winkt"
+ },
+ {
+  "name": "story-do",
+  "label": "Mini-Tipp der Woche",
+  "t": "Schau in deinen PK-Ausweis.",
+  "sub": "Dort steht deine Rentenprognose. Dein Arbeitgeber oder deine Pensionskasse gibt ihn dir auf Anfrage.",
+  "tone": "gold",
+  "fig": "blazer_dokument"
+ },
+ {
+  "name": "story-sa",
+  "label": "Morgen auf meinem Profil",
+  "t": "Meine Firmen, meine Geschichte.",
+  "sub": "Neuer Beitrag, Sonntag 19:30.",
+  "tone": "navy",
+  "fig": "zeigt_rechts"
+ }
+]

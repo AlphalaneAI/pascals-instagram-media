@@ -1,0 +1,77 @@
+{
+ "label": "Sprüche wörtlich genommen",
+ "music": "lift",
+ "slides": [
+  {
+   "t": "Nicht den Tag planen,",
+   "sub": "vom Tag geplant werden.",
+   "note": "Der Tag hat den volleren Kalender.",
+   "hl": [
+    "Tag geplant"
+   ],
+   "size": 76,
+   "fig": "laptop",
+   "d": 2.8,
+   "style": "navy"
+  },
+  {
+   "t": "Nicht die Hantel stemmen,",
+   "sub": "die Ausrede stemmen.",
+   "note": "Hantel: 20 kg. Ausrede: 200 kg.",
+   "hl": [
+    "Ausrede"
+   ],
+   "size": 76,
+   "fig": "hantel",
+   "d": 2.8,
+   "style": "sage"
+  },
+  {
+   "t": "Nicht das Kind ins Bett bringen,",
+   "sub": "vom Kind ins Bett gebracht werden.",
+   "note": "Das Kind gewinnt. Immer.",
+   "hl": [
+    "Kind ins Bett gebracht"
+   ],
+   "size": 70,
+   "fig": "papa_kind",
+   "d": 3.0,
+   "style": "gold"
+  },
+  {
+   "t": "Nicht das Handy checken,",
+   "sub": "vom Handy gecheckt werden.",
+   "note": "Es weiss, wie lange du heute schon da bist.",
+   "hl": [
+    "gecheckt"
+   ],
+   "size": 76,
+   "fig": "smartphone",
+   "d": 2.8,
+   "style": "navy"
+  },
+  {
+   "t": "Nicht das Meeting verlassen,",
+   "sub": "vom Meeting verlassen werden.",
+   "note": "Alle sind schon weg. Du bist noch da.",
+   "hl": [
+    "verlassen werden"
+   ],
+   "size": 76,
+   "fig": "blazer_dokument",
+   "d": 2.8,
+   "style": "ivory"
+  },
+  {
+   "t": "Welcher Spruch passt zu dir?",
+   "sub": "Schreib deinen eigenen in die Kommentare.",
+   "hl": [
+    "deinen eigenen"
+   ],
+   "size": 76,
+   "fig": "idee",
+   "d": 3.4,
+   "style": "sage"
+  }
+ ]
+}

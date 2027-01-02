@@ -1,0 +1,25 @@
+[
+ {
+  "name": "story-mo",
+  "label": "Heute auf meinem Profil",
+  "t": "3 Zahlen, die du kennen solltest.",
+  "sub": "Neues Reel auf meinem Profil.",
+  "tone": "ivory",
+  "fig": "sparschwein"
+ },
+ {
+  "name": "story-sa",
+  "label": "Heute auf meinem Profil",
+  "t": "5 Dinge, die du im Januar nicht musst.",
+  "sub": "Neues Karussell. Welche brauchst du gerade?",
+  "tone": "sage"
+ },
+ {
+  "name": "story-so",
+  "label": "Heute auf meinem Profil",
+  "t": "4 Prompts, die dir Zeit sparen.",
+  "sub": "Neues Karussell zur KI im Alltag.",
+  "tone": "gold",
+  "fig": "laptop"
+ }
+]

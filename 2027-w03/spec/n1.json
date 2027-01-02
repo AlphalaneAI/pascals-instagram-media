@@ -1,0 +1,40 @@
+{
+ "label": "Geld-Basics",
+ "music": "lofi",
+ "slides": [
+  {
+   "t": "Budget in 10 Minuten.",
+   "hl": [
+    "10 Minuten"
+   ],
+   "size": 84,
+   "fig": "laptop",
+   "d": 3.0
+  },
+  {
+   "t": "1. Alle Einnahmen aufschreiben.",
+   "sub": "Lohn, Zulagen, Nebenverdienst.",
+   "size": 74,
+   "fig": "blazer_dokument"
+  },
+  {
+   "t": "2. Fixkosten abziehen.",
+   "sub": "Miete, Krankenkasse, Abos.",
+   "size": 76,
+   "fig": "smartphone"
+  },
+  {
+   "t": "3. Den Rest einteilen.",
+   "sub": "Zuerst Sparen, dann Alltag.",
+   "size": 76,
+   "fig": "sparschwein"
+  },
+  {
+   "t": "Wann machst du dein Budget?",
+   "sub": "Schreib mir den Tag.",
+   "size": 76,
+   "fig": "idee",
+   "d": 3.2
+  }
+ ]
+}

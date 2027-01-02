@@ -1,0 +1,29 @@
+{
+ "music": "none",
+ "slides": [
+  {
+   "style": "photo",
+   "bg": "assets/fotos/anzug-gehend.jpg",
+   "t": "Gib deine Träume nicht auf.",
+   "size": 92,
+   "d": 3.2
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/anzug-gehend.jpg",
+   "t": "Ich habe mit 120 Followern angefangen.",
+   "size": 84,
+   "d": 3.2
+  },
+  {
+   "style": "photo",
+   "bg": "assets/fotos/anzug-gehend.jpg",
+   "t": "Heute habe ich 2 Millionen.",
+   "size": 92,
+   "hl": [
+    "2 Millionen."
+   ],
+   "d": 3.4
+  }
+ ]
+}

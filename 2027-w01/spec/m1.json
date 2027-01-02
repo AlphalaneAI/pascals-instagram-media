@@ -1,0 +1,10 @@
+{
+ "music": "lift",
+ "slides": [
+  {"style": "photo", "bg": "assets/fotos/anzug-gehend.jpg", "t": "Montag, 4. Januar. 3 Fragen für deine Woche.", "size": 80, "d": 3.2},
+  {"style": "photo", "bg": "assets/fotos/anzug-gehend.jpg", "t": "1. Was ist diese Woche wirklich wichtig?", "size": 78, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/office.jpg", "t": "2. Was darf ich bewusst weglassen?", "size": 78, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/see-sonnenuntergang.jpg", "t": "3. Was tut mir gut und kommt fix in den Kalender?", "size": 72, "d": 3.4},
+  {"style": "photo", "bg": "assets/fotos/kueste-selfie.jpg", "t": "Welche Frage ist deine? Schreib mir die Nummer.", "size": 76, "d": 3.2}
+ ]
+}

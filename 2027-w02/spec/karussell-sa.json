@@ -1,0 +1,41 @@
+{
+ "cover": {
+  "photo": "assets/fotos/office.jpg",
+  "yb": 0.2,
+  "kicker": "Neues Jahr:",
+  "title": "5 Dinge, die du im Januar nicht musst.",
+  "y": 920
+ },
+ "items": [
+  {
+   "t": "Perfekt starten.",
+   "s": "Ein unperfekter Start schlägt jeden perfekten Plan."
+  },
+  {
+   "t": "Dich mit anderen vergleichen.",
+   "s": "Der wichtigste Vergleich ist dein Ich von letzter Woche."
+  },
+  {
+   "t": "Alles auf einmal ändern.",
+   "s": "Eine Gewohnheit reicht für den Anfang."
+  },
+  {
+   "t": "Zu allem Ja sagen.",
+   "s": "Ein Nein zu etwas ist ein Ja zu etwas anderem."
+  },
+  {
+   "t": "Jeden Tag Vollgas geben.",
+   "s": "Pausen gehören zum Plan."
+  }
+ ],
+ "end": {
+  "photo": "assets/fotos/wald.jpg",
+  "fx": 0.5,
+  "fy": 0.33,
+  "zoom": 0.55,
+  "title": "Welche davon brauchst du gerade?",
+  "sub": "Schreib mir die Nummer in die Kommentare ↓",
+  "cta": "Und speichere dir das für schwache Tage."
+ },
+ "tone": "sage"
+}

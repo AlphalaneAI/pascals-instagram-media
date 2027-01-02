@@ -1,0 +1,9 @@
+{
+ "music": "tech",
+ "slides": [
+  {"style": "photo", "bg": "assets/fotos/wald.jpg", "t": "3 Trainingstage reichen. Ehrlich.", "size": 88, "d": 3.0},
+  {"style": "photo", "bg": "assets/fotos/wald.jpg", "t": "Ganzkörper, 45 Minuten, Gewichte aufschreiben.", "size": 76, "d": 3.4},
+  {"style": "photo", "bg": "assets/fotos/felsen-schritt.jpg", "t": "Lieber 3 Mal gemacht als 6 Mal geplant.", "size": 76, "d": 3.2},
+  {"style": "photo", "bg": "assets/fotos/felsen-schritt.jpg", "t": "Wann trainierst du diese Woche?", "size": 76, "d": 3.2}
+ ]
+}
