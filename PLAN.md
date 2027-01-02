@@ -162,3 +162,6 @@ Einfarbiger Hintergrund, Pascal freigestellt, riesige Headline, winziger Gag-Tex
 
 ## Text-Reels (Pascal, 30.12.2026)
 Stil «Leute fragen … Bro, ich bin über 30», Text auf eigenem Clip (Gym-/Lifestyle-Clips von Pascal), Standbild-Länge = Clip-Länge, leise Musik. Bauvorlage `tools/text_reel.py`, Dateien `text-reels/`. Zusätzlich zum Rhythmus, 15:03 (IG + FB): 30.12. v1, 2.1. v6, 6.1. w11 (Waschmaschine), 9.1. v5, 12.1. w2, 15.1. v2, 18.1. w5, 21.1. v3, 24.1. w9, 27.1. w6, 30.1. v4, 2.2. w4, 5.2. w8, 8.2. v7, 11.2. w7, 14.2. w10, 17.2. w1, 20.2. w12, 23.2. w13.
+
+## Foto «Rosa Anzug» (Pascal, 2.1.2027)
+`assets/fotos/pascal-rosa-anzug.jpg` (Porträt im rosa Anzug mit Fliege, Begleitung entfernt, 788 × 1215) ist von Pascal für Beiträge freigegeben und soll künftig regelmässig verwendet werden: Karussell-Titelbilder, Reels mit Foto, Meme-Reels, Storys, Hochzeits-/Festlich-Themen. Wegen der kleinen Auflösung eher als Titelbild oder mit Text darüber als füllend auf Vollbild. Bitte in die Foto-Rotation aufnehmen (neben den 7 Fotos in `assets/fotos`).
